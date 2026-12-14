@@ -1,0 +1,1996 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f5f4ee">
+  <meta name="description" content="Dolphin Street Production, Москва. Книги, реклама, упаковка, дизайн, видео и мероприятия. Проекты, клиенты и контакты студии.">
+  <meta property="og:title" content="Dolphin Street Production">
+  <meta property="og:description" content="Дизайн и продакшн с 2013 года. Портфолио студии.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="assets/selection/1.jpg">
+  <meta property="og:image:alt" content="Маски для гостей премьеры «Турандот». Dolphin Street Production">
+  <link rel="preload" href="assets/archive/commonparts/dsplogo.svg" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/selection/1.jpg" as="image" fetchpriority="high">
+  <title>Dolphin Street Production — студия дизайна и продакшна</title>
+  <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
+  <script>
+    // Keep the first paint in sync while the portfolio is parsed.
+    if ((!location.hash || location.hash === '#top') && Element.prototype.animate &&
+        !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro-pending');
+      window.addEventListener('load', () => document.documentElement.classList.remove('intro-pending'), {once:true});
+    }
+  </script>
+  <link rel="stylesheet" href="assets/studio.css">
+  <style>
+/* Print-room edition. All textures, masks are local. */
+:root{
+ --stock:#f5f4ee;
+ --stock-edge:#e9e7df;
+ --ivory:#fbfaf7;
+ --ink:#171713;
+ --muted:#52524c;
+ --fine:#cfcec6;
+ --line:#c9c7be;
+ --spot:#e64c18;
+ --stock-noise:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22216%22%20height%3D%22216%22%20viewBox%3D%220%200%20216%20216%22%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%25%22%20y%3D%220%25%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%22.68%20.83%22%20numOctaves%3D%223%22%20seed%3D%2241%22%20stitchTiles%3D%22stitch%22%20result%3D%22n%22%2F%3E%3CfeColorMatrix%20in%3D%22n%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%201%200%200%200%200%201%200%200%200%200%201%20.35%20.35%20.3%200%200%22%20result%3D%22h%22%2F%3E%3CfeDiffuseLighting%20in%3D%22h%22%20lighting-color%3D%22%23ffffff%22%20surfaceScale%3D%221.72%22%20diffuseConstant%3D%221.15%22%3E%3CfeDistantLight%20azimuth%3D%22226%22%20elevation%3D%2264%22%2F%3E%3C%2FfeDiffuseLighting%3E%3C%2Ffilter%3E%3Cpath%20fill%3D%22%23fff%22%20opacity%3D%22.34%22%20filter%3D%22url(%23f)%22%20d%3D%22M0%200h216v216H0z%22%2F%3E%3C%2Fsvg%3E");
+}
+body{background:var(--stock-noise) var(--stock)}
+header,.intro{background-color:var(--stock);background-image:var(--stock-noise)}
+header .wordmark{mix-blend-mode:multiply}
+header .bar{position:relative}
+.bar::before{
+ content:"";height:1px;position:absolute;inset:auto var(--edge) 0;
+ background:#746d5b31;box-shadow:0 1px 0 #ffffffd1;
+}
+header .action,.view button[aria-pressed=true]{
+ background:#191915;color:#fff;box-shadow:inset 0 1.5px 1.5px #0006,0 1px .4px #fffd;
+}
+header .action{transition:background .28s,transform .28s var(--ease)}
+.heading{
+ padding-block:clamp(20px,min(2.15vw,3.05svh),55px) clamp(28px,min(2.8vw,4svh),65px);
+}
+.heading p{color:#282822}
+.heading h1{
+ font-size:min(10.73vw,225px);letter-spacing:-.046em;
+ color:var(--ink);font-weight:500;
+}
+.heading h1 span{
+ color:#191915;
+ text-shadow:0 1.5px 0 #fff,0 -.6px .35px #0e0e0a40;
+}
+.intro{
+ isolation:isolate;border:0;
+ box-shadow:inset 0 -1px #928c7a62,inset 0 -2px #fff9,0 7px 12px -11px #27211244;
+}
+.intro::before{
+ content:"";position:absolute;left:0;right:0;bottom:0;top:7%;
+ z-index:-1;background:radial-gradient(ellipse at 50% 55%,#c2bbab38,transparent 71%);pointer-events:none;
+}
+.fan{
+ --w:min(30.7vw,640px);
+ --h:clamp(270px,min(31.5vw,calc((77svh - min(10.52vw,221px) - 65px) / 1.21)),680px);
+ touch-action:pan-y pinch-zoom;
+}
+.print{touch-action:pan-y pinch-zoom;outline-offset:6px}
+.showcase .deck-nav{
+ padding-top:clamp(11px,1.3svh,32px);padding-bottom:clamp(25px,3.7svh,60px);
+ grid-template-columns:1fr minmax(auto,2fr) 1fr;
+ gap:clamp(10px,1.7vw,40px);position:relative;
+}
+.deck-nav .arrows{gap:clamp(14px,1.55vw,30px)}
+.deck-nav .arrows .round{
+ width:clamp(46px,3.6vw,65px);height:clamp(46px,3.6vw,65px);border-color:#9c9b93;
+ background:#ffffff27;box-shadow:0 1px 0 #ffffff8a;
+}
+.deck-nav .arrows .round .icon{width:51%;height:51%}
+.deck-nav .count{
+ display:flex;gap:clamp(8px,.83vw,17px);margin:0;
+ font:500 clamp(13px,1.02vw,21px)/1 ui-monospace,Menlo,monospace;letter-spacing:-.02em;
+}
+.deck-nav .count i{height:2px;width:clamp(32px,3.6vw,66px);background:#cccac0}
+.deck-nav .count i::after{background:var(--spot)}
+.deck-nav .selected{
+ justify-self:center;cursor:default;font-size:clamp(16px,1.38vw,28px);
+ min-width:0;gap:.65em;letter-spacing:-.029em;text-align:left;
+}
+.deck-nav .selected strong{white-space:nowrap;font-weight:600}
+.deck-nav .selected span{color:#474740;text-wrap:pretty}
+@media (hover:hover) and (pointer:fine){
+ .deck-nav .arrows .round:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+}
+@media(min-width:801px) and (max-width:1100px){
+ .heading p{font-size:1.57vw}
+ .deck-nav .selected{font-size:16px}
+ .deck-nav .arrows{gap:12px}
+ .deck-nav .count i{width:27px}
+ .showcase .deck-nav{grid-template-columns:1fr minmax(auto,1.8fr) 1fr;gap:8px}
+ .fan{--h:clamp(269px,min(36vw,47svh),410px)}
+}
+@media(max-width:800px){
+ .bar nav{background:var(--stock) var(--stock-noise)}
+ .heading{gap:20px;padding-block:22px 30px}
+ .heading h1{font-size:14.45vw}
+ .heading p{max-width:28em}
+ .showcase .deck-nav{grid-template-columns:auto auto;gap:12px 10px;padding-block:0 33px}
+ .deck-nav .selected{grid-column:1/-1;min-height:43px;justify-self:center;gap:.6em;font-size:clamp(17px,2.65vw,20px)}
+ .deck-nav .arrows,.obj-launch{grid-row:2}
+ .fan{--w:45vw;--h:49vw}
+}
+@media(max-width:600px){
+ .heading{gap:16px;padding-block:21px 23px}
+ .fan{--w:65.5vw;--h:clamp(234px,min(79vw,42svh),430px)}
+ .deck-nav .arrows{gap:10px}
+ .deck-nav .selected{text-align:left;justify-self:start;font-size:clamp(16px,4.35vw,22px);min-height:47px}
+ .deck-nav .count{font-size:13px;gap:6px}
+ .deck-nav .count i{width:19px}
+ .deck-nav .arrows .round{height:44px;width:44px}
+}
+@media(max-width:368px){
+ .showcase .deck-nav{gap:6px;padding-bottom:24px}
+ .deck-nav .arrows{gap:7px}
+ .deck-nav .arrows .round{height:41px;width:41px}
+ .deck-nav .count{font-size:12px;gap:4px}
+ .deck-nav .count i{width:10px}
+ .deck-nav .selected{font-size:15px;gap:9px}
+}
+@media(max-width:340px){
+ .deck-nav .arrows{gap:6px}
+ .deck-nav .count i{width:7px}
+ .deck-nav .arrows .round{height:39px;width:39px}
+ .heading h1{font-size:14.27vw}
+}
+
+@media (min-width:369px) and (max-width:385px){
+ .deck-nav .arrows{gap:8px}
+ .deck-nav .count i{width:15px}
+ .deck-nav .count{font-size:12px}
+}
+@media (max-width:600px) and (max-height:745px){
+ .heading{gap:12px;padding-block:14px 15px}
+ .showcase .deck-nav{gap:7px;padding-bottom:22px}
+ .deck-nav .selected{min-height:42px}
+ .fan{--h:clamp(192px,min(75vw,39.2svh),310px)}
+}
+@media (max-width:600px) and (max-height:610px){
+ .heading{gap:10px;padding-block:10px 12px}
+ .heading p{line-height:1.16}
+ .showcase .deck-nav{gap:3px;padding-bottom:15px}
+ .fan{--h:clamp(175px,min(72vw,36.4svh),265px)}
+}
+@media(min-width:601px) and (max-width:800px) and (max-height:860px){
+ .heading{padding-block:15px 20px;gap:14px}
+ .fan{--h:min(47vw,37.5svh)}
+ .showcase .deck-nav{padding-bottom:18px;gap:7px}
+}
+@media(min-width:801px) and (max-width:1100px) and (max-height:690px){
+ .fan{--h:min(34vw,40svh)}
+ .showcase .deck-nav{padding-bottom:18px}
+}
+/* Press registration, service indexing and a magnifier over the original engraving. */
+#projects .filters button[aria-pressed=true]::after{background-color:var(--spot)}
+#projects .view button[aria-pressed=true]{color:white}
+#projects .service-tag{background-color:transparent}
+#projects :is(input,select):focus-visible{outline-color:var(--ink)}
+.work-search:focus-within{border-color:var(--spot)}
+#projects .label-row h2 sup,#clients .label-row h2 sup{
+ display:inline-block;font:500 .18em/1.1 Menlo,monospace;
+ letter-spacing:-.03em;padding:.35em 0 .25em;margin:.3em 0 0 .64em;
+ border-bottom:2px solid var(--spot)
+}
+#projects .gallery:not(.proof,.listing) .art::after{
+ content:'';position:absolute;inset:17px;pointer-events:none;
+ --rule:linear-gradient(white,white);
+ background:
+   var(--rule) left top/20px 1.5px,var(--rule) left top/1.5px 20px,
+   var(--rule) right top/20px 1.5px,var(--rule) right top/1.5px 20px,
+   var(--rule) left bottom/20px 1.5px,var(--rule) left bottom/1.5px 20px,
+   var(--rule) right bottom/20px 1.5px,var(--rule) right bottom/1.5px 20px;
+ background-repeat:no-repeat;filter:drop-shadow(0 1px 2px #0005);
+ opacity:0;transform:scale(.91);transition:opacity .2s,transform .52s var(--ease);
+}
+#projects .gallery:not(.proof,.listing) .work:focus-visible .art::after{opacity:.94;transform:none}
+@media (hover:hover) and (pointer:fine){
+ #projects .gallery:not(.proof,.listing) .work:hover .art::after{opacity:.94;transform:none}
+}
+.offers{counter-reset:services}
+.offer{counter-increment:services;position:relative}
+.offer::before{content:counter(services,decimal-leading-zero);
+ position:absolute;top:.94em;left:0;letter-spacing:.03em;
+ font:500 clamp(11px,.83vw,17px)/1.12 ui-monospace,Menlo,monospace;
+ color:#79786f;border-left:1.55em solid #d5d3c8;padding-left:.6em;
+ transition:color .28s,border-color .38s;
+}
+.offer:focus-within::before{border-color:var(--spot);color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.offer:hover::before{border-color:var(--spot);color:var(--ink)}}
+.offer{padding-top:clamp(43px,3.8vw,78px)}
+.offer-photo{background:transparent}
+.offer h3,.statement h3{letter-spacing:-.032em}
+.offer-topics .service-tag{border-color:#cbc9bf}
+#studio .banknotes{
+ position:relative;max-width:530px;
+ padding:clamp(10px,1vw,21px);background:#fffefb var(--stock-noise);
+ box-shadow:0 0 1px #26211961,0 1px 1px #1a170c27,2px 6px 13px #322c1c18,6px 18px 20px -9px #231f191a;
+}
+.engraving{position:relative;user-select:none;-webkit-user-select:none;isolation:isolate}
+.engraving>img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.glass{
+ position:absolute;left:0;top:0;width:33%;aspect-ratio:1;
+ padding:1.44%;border-radius:50%;pointer-events:none;
+ background:conic-gradient(from 25deg,#161615,#4c4a44 8%,#131311 16%,#30302e 24%,#121211 32%,#0b0b0a 40%,#605f59 47%,#191918 56%,#141414 66%,#474643 74%,#0b0b0a 78%,#292827 88%,#181817);
+ box-shadow:inset 0 1px 1px #fff9,inset 0 -1px 1px #070705,0 1px 0 #111,0 2px 0 #181817,0 3px 1px #24211e,2px 5px 4px #0f0d0938,5px 13px 15px #1a140f55;
+ will-change:transform;
+}
+.glass::before{
+ content:"";position:absolute;inset:1.3%;border-radius:50%;
+ border:1px solid #87857d;box-shadow:0 0 0 1px #05050582;opacity:.76;
+}
+.glass-optic{
+ position:relative;width:100%;height:100%;
+ overflow:hidden;border-radius:50%;background:#ddd;isolation:isolate;
+}
+.banknotes .glass-optic img{max-width:none;position:absolute;inset:0 auto auto 0;will-change:transform}
+.glass-optic::after{
+ content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+ background:
+   radial-gradient(ellipse at var(--beam,30%) -7%,#fffffff2 0%,#ffffff52 26%,transparent 42%),
+   linear-gradient(131deg,#dcedff24 26%,transparent 27%,transparent 72%,#eeefff2a 90%);
+ box-shadow:inset 0 0 0 1px #0b0a07, inset 0 3px 5px #0005,inset 0 0 11px #241c0b59;
+}
+.glass-control{
+ position:absolute;inset:0;width:100%;height:100%;margin:0;border:none;cursor:grab;
+ opacity:0;touch-action:pan-y pinch-zoom;-webkit-tap-highlight-color:transparent;
+}
+.glass-control:active{cursor:grabbing}
+.engraving:has(.glass-control:focus-visible){outline:3px solid #002fa7;outline-offset:4px}
+.glass-caption{
+ display:flex;align-items:center;gap:.56em;color:#48473f;margin:1.12em 0 .19em;
+ font-size:clamp(14px,1vw,19px);font-weight:400;line-height:1.3;letter-spacing:-.015em
+}
+.glass-caption .icon{width:1.25em;height:1.25em}
+.client-logo img,.client-logo svg{mix-blend-mode:multiply}
+footer#contacts{
+ background:var(--stock-noise) var(--stock);
+ border-top:1px solid #0e0e0d;position:relative;
+}
+#contacts .end{position:relative}
+#contacts .end::after{
+ content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+ width:75px;height:12px;background:linear-gradient(to right,#494945 0 18%,transparent 18% 21%,#77766d 21% 39%,transparent 39% 42%,#b4b2a7 42% 60%,transparent 60% 63%,#efeee7 63% 81%,transparent 81% 84%,#e64c18 84% 100%);
+}
+@media(max-width:800px){
+ .offer::before{top:.88em}
+ .offer{padding-top:43px}
+ .glass{width:35%;padding:1.7%}
+ #contacts .end::after{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+ #services .offer::before,#projects .art::after{transition:none!important}
+
+ .open-proof:hover{transform:none}
+}
+@media(forced-colors:active){
+ .heading h1 span{background:none;color:CanvasText;filter:none}
+ .glass-control{opacity:1;position:static;height:32px}
+}
+
+#projects .label-row h2 sup,#clients .label-row h2 sup{font-size:clamp(12px,.18em,29px)}
+#studio .banknotes .glass-control{touch-action:pan-y pinch-zoom}
+@media (max-width:650px){.glass-caption{margin-top:1.25em}}
+
+.section h2:not(:has(a)){text-shadow:0 1.1px .2px #fff,0 -.6px .35px #0e0e0a40}
+#services>h2{display:flex;align-items:center;justify-content:space-between}
+.dsp-stamp{display:inline-block;width:.87em;height:.87em;transform:rotate(5deg);color:#e2dfd5;filter:drop-shadow(0 1.3px .38px #fff) drop-shadow(-.45px -1.15px .53px #685d4395)}
+#services .offers{position:relative}
+#services .offers::after{content:'';position:absolute;inset:-1px 0 auto auto;width:clamp(58px,6.25vw,125px);height:3px;background:linear-gradient(to right,#00a6ca 25%,#db2266 25% 50%,#eabc08 50% 75%,var(--ink) 75%)}
+/* Full-bleed photographs from the original fan. */
+.print-intro{flex:none;padding-bottom:.12em}
+.print-intro p{letter-spacing:-.03em}
+.fan .paper::after{box-shadow:none}
+.fan .paper img{display:block;width:100%;height:100%;object-fit:cover}
+.deck-nav .selected.open-proof{
+ font-weight:400;color:var(--ink);border-radius:0;text-align:left;background:none;box-shadow:none;white-space:normal;
+ justify-content:center;padding:0;cursor:pointer;min-height:44px;
+}
+.deck-nav .selected.open-proof .icon{width:1em;height:1em;stroke-width:1.75}
+.deck-nav .selected.open-proof:hover{transform:none}
+.deck-nav .selected.open-proof:hover span{color:var(--ink)}
+@media(min-width:801px) and (max-width:1120px){
+ .print-intro p{font-size:clamp(13px,1.55vw,18px)}
+ 
+ 
+}
+@media(min-width:601px) and (max-width:800px){
+ .print-intro p{max-width:30em}
+ .showcase .deck-nav{padding-bottom:25px}
+}
+@media(max-width:800px){.print-intro p{padding:0}.print-intro{flex:1 1 auto}}
+@media(max-width:600px){
+ 
+ 
+ 
+ .deck-nav .selected.open-proof{justify-content:start;justify-self:stretch}
+ .deck-nav .selected.open-proof .icon{margin-left:auto}
+ .heading{gap:14px;padding-block:18px 22px}
+ .print-intro p{font-size:clamp(15px,4.27vw,22px);line-height:1.2}
+}
+@media(max-width:600px) and (max-height:745px){
+ .heading{gap:11px;padding-block:13px 15px}
+ 
+ .showcase .deck-nav{padding-bottom:20px}
+}
+@media(max-width:600px) and (max-height:610px){
+ .print-intro p{font-size:14.5px}
+ .heading{gap:9px;padding-block:10px 12px}
+ .fan{--h:clamp(170px,min(69vw,35.6svh),250px)}
+}
+@media(min-width:601px) and (max-width:800px) and (max-height:780px){
+ .fan{--h:min(43vw,33svh)}
+}
+/* The same embossed stock runs through the catalogue, contact form, project cards and lightbox. */
+:root,body,header,.intro,main,.section,footer#contacts,.bar nav.shown,dialog,dialog::backdrop,.reader,.viewer,.viewer-bar,.credits{
+ background-color:var(--stock);background-image:var(--stock-noise);background-blend-mode:normal;color:var(--ink)
+}
+#projects,#services,#studio,#clients{background:var(--stock-noise) var(--stock)}
+main{background-position:center top}
+#contacts .end .brand img,.toolbar .signature img{filter:none;mix-blend-mode:multiply}
+footer#contacts{border-color:var(--line)}
+#contacts :is(.end,.studio-links,.brief,.office){border-color:var(--line)}
+#contacts :is(.brief label,.mandatory,.draft-note,.draft-status){color:#46443c}
+#contacts :is(input,textarea,select){background:transparent;color:var(--ink);border-color:#969181}
+#contacts :is(input,textarea,select):focus{border-color:var(--ink)}
+#contacts textarea::placeholder{color:#5a574d}
+#contacts select option{background:var(--stock);color:var(--ink)}
+#contacts .draft-actions button:first-child,.credits .replay{background:var(--ink);color:var(--ivory)}
+#contacts .end::after{background:linear-gradient(to right,#c0bdb3 0 18%,transparent 18% 21%,#a09d94 21% 39%,transparent 39% 42%,#535249 42% 60%,transparent 60% 63%,#171713 63% 81%,transparent 81% 84%,#e64c18 84% 100%)}
+.read-book,.client-logo,.offer-photo,.work-search input,.facets select{background:transparent}
+.offer-photo img,.client-logo img,.credits img{mix-blend-mode:multiply}
+.spread,.page.right,.details button,.details button:only-child,.cover img.archive-cover,.left:has(.archive-cover),.art,.magnify,.selection-summary button{
+ background:var(--stock-noise) var(--ivory)
+}
+.reader,.viewer,.viewer-bar,.credits{background-color:var(--stock-edge)}
+.reader .spread{box-shadow:0 1px 0 #bdb8ae,0 3px 0 -1px #deddd7,0 6px 0 -2px #b9b6ad,2px 12px 19px #30271824,7px 30px 60px #261d0f29}
+dialog .round{border-color:#949385;color:var(--ink)}
+dialog .close-photo{background:var(--stock-noise) var(--ivory)}
+dialog .round:hover{background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+dialog .progress{background:var(--spot)}
+  </style>
+  <link rel="stylesheet" href="assets/experiment-3d/viewer.css">
+  <noscript><style>.deck-nav,.fan{display:none!important}</style></noscript>
+</head>
+<body id="top">
+  <a class="skip-main" href="#projects">К портфолио</a>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="plate-ds" viewBox="0 0 80 80"><g>
+	<path fill="currentColor" d="M42.301,32.896c-0.119-0.313-0.219-0.633-0.316-0.953v30.939h13.414c0.137,0,0.281-0.02,0.412-0.02
+		c5.52-0.221,9.928-4.758,9.928-10.332c0-5.566-4.408-10.102-9.928-10.316c-0.111-0.016-0.227-0.023-0.338-0.023
+		c-0.023,0-0.051-0.006-0.074-0.006c-4.906-0.143-9.195-2.725-11.717-6.586C43.137,34.756,42.674,33.854,42.301,32.896z"/>
+	<path fill="currentColor" d="M0,0v80h80V0H0z M70.059,17.387h-14.24c-0.119,0-0.23,0.014-0.338,0.014
+		c-5.547,0.191-9.99,4.725-9.99,10.314c0,5.586,4.443,10.129,9.99,10.32c0.109,0,0.227,0.031,0.338,0.031
+		c7.799,0.219,14.061,6.598,14.061,14.451c0,7.865-6.262,14.246-14.061,14.473v0.008h-0.414H38.199v-0.049H9.941V13h32.043v10.497
+		c0.098-0.317,0.197-0.635,0.316-0.942c0.371-0.963,0.84-1.865,1.381-2.711c2.525-3.883,6.85-6.469,11.799-6.586v-0.014h0.338h14.24
+		V17.387z"/>
+	<path fill="currentColor" d="M13.301,13.098v12.406c7.996-0.004,14.471,6.475,14.471,14.457c0,7.996-6.475,14.473-14.471,14.473v12.41
+		c14.967,0,27.096-12.021,27.096-26.883C40.396,25.129,28.27,13.098,13.301,13.098z"/>
+</g></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M2.5 12h19M13 3.5l8.5 8.5-8.5 8.5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.5 5.5M7 10.6h7.2m-3.6-3.6v7.2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="1.5"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v10A1.5 1.5 0 0 0 4 15.5h1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 6"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 22V2M3 11l9-9 9 9"/></symbol>
+  
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.4 15.4 6 6"/></symbol>
+    <symbol id="filter-icon" viewBox="0 0 24 24"><path d="M2 7h8m5 0h7M2 17h3m5 0h12"/><circle cx="12.5" cy="7" r="2.5"/><circle cx="7.5" cy="17" r="2.5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M6 3.5v17l15-8.5z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 4v16M16 4v16"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z"/></symbol>
+    <symbol id="list" viewBox="0 0 24 24"><path stroke-width="2.1" d="M1 4h22M1 12h22M1 20h22"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6M3 15v6h6M15 3h6v6M15 21h6v-6"/></symbol>
+    <symbol id="sheet-icon" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><path d="M1 3h6v5H1zm8 0h6v5H9zm8 0h6v5h-6zM1 10h6v5H1zm8 0h6v5H9zm8 0h6v5h-6zM1 17h6v4H1zm8 0h6v4H9zm8 0h6v4h-6z"/></g></symbol>
+    <symbol id="sequence" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 3h13v9H1zm15 0h7v9h-7zM1 14h7v7H1zm9 0h13v7H10z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 5Q8 2 1.5 4v15q6-2 10.5 1 4.5-3 10.5-1V4Q16 2 12 5v15"/></symbol>
+    <symbol id="obj-cube" viewBox="0 0 24 24"><g stroke-linejoin="round"><path d="M12 1.8 22 7.1v10L12 22.4 2 17.1v-10Z"/><path d="M2 7.1 12 12.4 22 7.1M12 12.4v10"/></g></symbol>
+    <symbol id="obj-orbit" viewBox="0 0 24 24"><path d="M15.5 18.3C19.5 17.5 22 15.4 22 12.9 22 9.7 17.6 7 12 7S2 9.7 2 12.9c0 2.8 3.8 5.3 9 5.6m-3.4-4.1 4.1 4.1-4.1 4.1M12 1v11"/></symbol>
+    <symbol id="obj-reset" viewBox="0 0 24 24"><path d="M4.6 8.6A8.3 8.3 0 1 1 4 15M4 3v6h6"/></symbol>
+  </svg>
+  <header>
+    <div class="frame bar">
+      <nav id="menu" aria-label="Навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#services">Услуги</a>
+        <a href="#studio">О компании</a>
+        <a href="#clients">Клиенты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="action" href="#contacts">Обсудить проект<svg class="icon"><use href="#out"/></svg></a>
+      <a class="brand wordmark" href="#top" aria-label="Dolphin Street Production, в начало">
+        <img src="assets/archive/commonparts/dsplogo.svg" width="326" height="113" alt="Dolphin Street Production" fetchpriority="high">
+      </a>
+      <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section class="intro" aria-label="Dolphin Street Production">
+      <div class="frame heading">
+        <h1 lang="en"><span>Dolphin</span> <span>Street</span></h1>
+        <div class="print-intro">
+          <p>Студия дизайна и&nbsp;полиграфии. <br>Издательские проекты, упаковка <br>и&nbsp;видеопродакшн с&nbsp;2013&nbsp;года.</p>
+        </div>
+      </div>
+      <div class="showcase" aria-label="Проекты студии" aria-roledescription="Карусель" role="region">
+        <div class="fan"></div>
+        <noscript>
+          <div class="frame obj-alternates">
+            <figure><img class="still" src="assets/selection/1.jpg" alt="TNT"><figcaption>TNT. Маски для «Турандот»</figcaption></figure>
+            <figure><img src="assets/selection/detailc73.jpg" alt="Приглашение Dior"><figcaption>Dior. Приглашение на показ</figcaption></figure>
+            <figure><img src="assets/selection/5.jpg" alt="Издание Castrol"><figcaption>Castrol. История рекордов</figcaption></figure>
+            <figure><img src="assets/selection/catalog-222.jpg" alt="Книга памяти «Аэрофлота»"><figcaption>Аэрофлот. Быть на высоте</figcaption></figure>
+            <figure><img src="assets/selection/catalog-364.jpg" alt="Реклама «Ротек»"><figcaption>Ротек. Природа совершенства</figcaption></figure>
+            <figure><img src="assets/selection/catalog-210.jpg" alt="Новогоднее оформление АБ «Мост»"><figcaption>АБ Мост. Новогодняя программа 2013–2017</figcaption></figure>
+            <figure><img src="assets/archive/clients/philips/philips-paket-platok-sq.jpg" alt="Конверт Philips"><figcaption>Philips. Пакет-конверт для платка</figcaption></figure>
+            <figure><img src="assets/archive/clients/standardbank/standardbankcal-sq.jpg" alt="Календарь Standard Bank"><figcaption>Standard Bank. Настольный календарь</figcaption></figure>
+          </div>
+          <p class="frame"><a href="assets/portfolio.pdf">Открыть портфолио PDF</a></p>
+        </noscript>
+        <div class="frame deck-nav">
+          <div class="arrows" role="group" aria-label="Листать проекты">
+            <button type="button" class="round" data-deck="-1" aria-label="Предыдущий проект" title="Предыдущий проект (←)" aria-keyshortcuts="ArrowLeft"><svg class="icon reverse" aria-hidden="true"><use href="#forward"/></svg></button>
+            <span class="count"><b>01</b><i aria-hidden="true"></i><span>08</span></span>
+            <button type="button" class="round" data-deck="1" aria-label="Следующий проект" title="Следующий проект (→)" aria-keyshortcuts="ArrowRight"><svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="selected open-proof" aria-controls="object-view" href="#project/turandot" id="proof-label" aria-live="polite" aria-atomic="true"><strong></strong><span></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <button type="button" class="obj-launch" aria-haspopup="dialog" aria-controls="object-view" aria-describedby="proof-label">
+            <svg class="icon" aria-hidden="true"><use href="#obj-cube"/></svg><span>Смотреть в&nbsp;3D</span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <section class="frame section" id="projects" tabindex="-1">
+      <div class="label-row">
+        <h2>Проекты<sup id="total">100</sup></h2>
+        <div class="work-actions">
+          <label class="work-search">
+            <svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+            <input id="query" type="search" autocomplete="off" placeholder="Проект или клиент" aria-label="Поиск по портфолио">
+          </label>
+          <div class="view" role="group" aria-label="Вид портфолио">
+          <button data-layout="grid" aria-pressed="true" aria-label="Плитка" title="Плитка"><svg class="icon"><use href="#grid"/></svg></button>
+          <button data-layout="sheet" aria-pressed="false" aria-label="Контактный лист" title="Контактный лист"><svg class="icon"><use href="#sheet-icon"/></svg></button>
+          <button data-layout="list" aria-pressed="false" aria-label="Список" title="Список"><svg class="icon"><use href="#list"/></svg></button>
+        </div>
+      </div>
+      </div>
+      <div class="browse">
+        <div class="filters" role="group" aria-label="Направления"></div>
+        <button id="narrow" aria-expanded="false" aria-controls="facets" aria-label="Фильтры каталога"><svg class="icon" aria-hidden="true"><use href="#filter-icon"/></svg><span>Фильтры</span><sup hidden></sup></button>
+      </div>
+      <div class="facets" id="facets" hidden>
+        <label><span>Категория</span><select id="category" aria-label="Категория проекта"><option value="">Все категории</option></select><svg class="icon" aria-hidden="true"><use href="#down"/></svg></label>
+        <label><span>Клиент</span><select id="client" aria-label="Клиент"><option value="">Все клиенты</option></select><svg class="icon" aria-hidden="true"><use href="#down"/></svg></label>
+        <button class="clear-filters">Сбросить фильтры <svg class="icon"><use href="#close"/></svg></button>
+      </div>
+      <div class="selection-summary" hidden><span></span><button aria-label="Сбросить выбор"><svg class="icon"><use href="#close"/></svg></button></div>
+      <div class="status-sr" role="status" id="results"></div>
+      <div class="proof-header" hidden aria-hidden="true">
+        <span class="crop-mark"></span>
+        <span class="sheet-count"></span><span class="proof-copy">Контактный лист</span>
+        <span class="inks"><i></i><i></i><i></i><i></i></span>
+        <span class="crop-mark"></span>
+      </div>
+      <div class="gallery"></div>
+      <div class="empty" hidden><p>Таких проектов не нашлось.</p><button class="clear-filters">Показать все проекты <svg class="icon"><use href="#forward"/></svg></button></div>
+      <div class="show-more"><button class="more"><span>Ещё проекты</span><svg class="icon"><use href="#plus"/></svg></button><button class="show-all" hidden>Показать все</button></div>
+    </section>
+    <section id="services" class="section frame">
+      <h2>Услуги<svg class="dsp-stamp" viewBox="0 0 80 80" aria-hidden="true"><use href="#plate-ds"/></svg></h2>
+      <div class="offers">
+        <article class="offer" id="offer-1">
+          <div class="offer-data">
+            <h3>Брендинг и дизайн</h3><span class="service-original">Креативно-дизайнерские работы</span>
+            <div class="offer-topics"><button type="button" data-category="1" class="service-tag">Креативная концепция</button><button type="button" data-category="2" class="service-tag">Графический дизайн</button></div>
+            <button type="button" class="service-next" data-offer="1">Смотреть 62 проекта<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/rotec" data-offer-case="42">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/rotek/rotec.jpg" alt="Шишка и лопатки турбины на обложке «Природа совершенства» для «Ротек»"></div>
+            <div class="offer-story">
+              <strong>Ротек<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>«Природа совершенства»</span>
+              <p>На обложке чешуйки шишки повторяют ритм лопаток турбины. Для «Ротек» мы разработали серию таких образов и слоганов.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-2">
+          <div class="offer-data">
+            <h3>Полиграфия</h3><span class="service-original">Print-production</span>
+            <div class="offer-topics"><button type="button" data-category="3" class="service-tag">Книги</button><button type="button" data-category="4" class="service-tag">Годовые отчёты</button><button type="button" data-category="5" class="service-tag">Буклеты</button><button type="button" data-category="6" class="service-tag">Блокноты, визитки, бланки</button><button type="button" data-category="7" class="service-tag">Папки</button><button type="button" data-category="8" class="service-tag">Плакаты, листовки, лифлеты</button><button type="button" data-category="9" class="service-tag">Календари</button><button type="button" data-category="10" class="service-tag">Открытки</button></div>
+            <button type="button" class="service-next" data-offer="2">Смотреть 75 проектов<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/dior" data-offer-case="73">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/dior/dior_inv_collage.jpg" alt="Приглашение Dior с чёрной лентой"></div>
+            <div class="offer-story">
+              <strong>Dior<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Приглашение на дефиле</span>
+              <p>Совместили два вида дизайнерской бумаги, тиснение и шелкографию. Атласную ленту закрепили вручную.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-3">
+          <div class="offer-data">
+            <h3>Видеопродакшн</h3><span class="service-original">Video-production</span>
+            <div class="offer-topics"><button type="button" data-category="11" class="service-tag">Рекламные ролики</button><button type="button" data-category="12" class="service-tag">Видео-презентации</button><button type="button" data-category="13" class="service-tag">Corporate-promotion</button></div>
+            <button type="button" class="service-next" data-offer="3">Смотреть 6 проектов<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/philips" data-offer-case="8">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/philips/philips318para.jpg" alt="Кадр из ролика о смартфоне Philips S318"><span class="play video-badge"><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span></div>
+            <div class="offer-story">
+              <strong>Philips<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Ролик для Philips S318</span>
+              <p>Создали две версии ролика о смартфоне: на русском и английском языках.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-4">
+          <div class="offer-data">
+            <h3>Нейминг</h3><span class="service-original">Бренд-нейминг</span>
+            <div class="offer-topics"><button type="button" data-category="14" class="service-tag">Событийный брендинг</button></div>
+            <button type="button" class="service-next" data-offer="4">Смотреть 4 проекта<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/work-38" data-offer-case="38">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/renova/restart.jpg" alt="Афиша и участники благотворительного марафона RESTART"></div>
+            <div class="offer-story">
+              <strong>Ренова<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Марафон RESTART</span>
+              <p>Придумали название благотворительного марафона, создали знак и оформили площадку.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-5">
+          <div class="offer-data">
+            <h3>Издание книг</h3>
+            <div class="offer-topics"><button type="button" data-category="15" class="service-tag">Корпоративные издания</button><button type="button" data-category="16" class="service-tag">Тематические издания</button></div>
+            <button type="button" class="service-next" data-offer="5">Смотреть 5 проектов<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/castrol" data-offer-case="2">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/images/5.jpg" alt="Разворот книги к 115-летию Castrol"></div>
+            <div class="offer-story">
+              <strong>Castrol<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>История рекордов</span>
+              <p>Выпустили юбилейную книгу к 115-летию Castrol. На развороте — история фирменной графики компании.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-6">
+          <div class="offer-data">
+            <h3>События и выставки</h3><span class="service-original">Мероприятия и выставки</span>
+            <div class="offer-topics"><button type="button" data-category="17" class="service-tag">Корпоративные мероприятия</button><button type="button" data-category="18" class="service-tag">Выставочные стенды</button></div>
+            <button type="button" class="service-next" data-offer="6">Смотреть 5 проектов<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/finval" data-offer-case="32">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/finval/finval-metal.jpg" alt="Выставочный стенд «Финвал» с синим подвесным фризом"></div>
+            <div class="offer-story">
+              <strong>Финвал<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Стенд «Финвал»</span>
+              <p>Построили стенд для выставки «Металлообработка». Над экспозицией подвесили кольцо с названием компании.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-7">
+          <div class="offer-data">
+            <h3>Упаковка и подарки</h3><span class="service-original">Подарки и сувениры</span>
+            <div class="offer-topics"><button type="button" data-category="19" class="service-tag">Упаковка</button><button type="button" data-category="20" class="service-tag">Пакеты</button><button type="button" data-category="21" class="service-tag">Платки</button><button type="button" data-category="22" class="service-tag">Ручки</button><button type="button" data-category="23" class="service-tag">Блокноты</button><button type="button" data-category="24" class="service-tag">Подарки</button></div>
+            <button type="button" class="service-next" data-offer="7">Смотреть 48 проектов<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/volvo" data-offer-case="68">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/volvotrucks/volvo-moleskin-collage.jpg" alt="Коробка с блокнотом и аккумулятором для клиентов Volvo Trucks"></div>
+            <div class="offer-story">
+              <strong>Volvo Trucks<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Набор для Comtrans</span>
+              <p>Для блокнота и внешнего аккумулятора сделали жёсткую коробку с ложементом и съёмной обложкой.</p>
+            </div>
+          </a>
+        </article>
+        <article class="offer" id="offer-8">
+          <div class="offer-data">
+            <h3>Веб-проекты</h3><span class="service-original">WEB-проекты</span>
+            <div class="offer-topics"><button type="button" data-category="25" class="service-tag">Создание сайтов</button></div>
+            <button type="button" class="service-next" data-offer="8">Смотреть 4 проекта<svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+          <a class="offer-case" href="#project/work-102" data-offer-case="102">
+            <div class="offer-photo"><img loading="lazy" decoding="async" src="assets/archive/clients/snfvostok/snf2022.jpg" alt="Календари SNF Vostok со ссылками на веб-приложение"></div>
+            <div class="offer-story">
+              <strong>SNF Vostok<svg class="icon" aria-hidden="true"><use href="#out"/></svg></strong>
+              <span>Календарь с QR-кодами</span>
+              <p>Для календарной программы создали раздел на портале SNF Vostok. На страницы проекта ведут QR-коды с печатных календарей.</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section id="studio" class="section frame">
+      <div class="studio-layout">
+        <div class="studio-print">
+          <h2>О компании</h2>
+          <figure class="banknotes">
+            <div class="engraving">
+              <img src="assets/archive/commonparts/about.jpg" alt="Фрагменты портретов на банкнотах разных стран" width="480" height="270" loading="lazy" draggable="false">
+              <div class="glass" hidden>
+                <div class="glass-optic" aria-hidden="true"><img src="assets/archive/commonparts/about.jpg" alt="" width="480" height="270" loading="lazy" draggable="false"></div>
+              </div>
+              <input class="glass-control" type="range" min="0" max="100" step="1" value="60" aria-label="Лупа. Рассмотреть фрагменты гравюры" aria-describedby="glass-note" hidden>
+            </div>
+            <figcaption class="glass-caption" hidden>
+              <svg class="icon" aria-hidden="true"><use href="#zoom"/></svg>
+              <span id="glass-note">Двигайте лупу по гравюре</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="statement">
+          <p>Dolphin Street Production LLC была зарегистрирована в России 1 марта 2013 года с целью предложить рынку высокий уровень обслуживания в области проектирования и производства печатных и видео-материалов, рекламного и делового характера.</p>
+          <h3>Наша специализация</h3>
+          <p>Креативно-дизайнерские работы и написание творческих сценариев с дальнейшей реализацией, принт- и видео-продакшн, проектирование и застройка выставочных стендов, а также производство подарков, сувениров и упаковочных материалов самого высокого уровня в рамках предложенных концептуальных решений.</p>
+          <h3>Наш стиль</h3>
+          <p>Индивидуальный подход к каждому клиенту и каждому проекту, строгое соблюдение норм корпоративной этики и высокий уровень профессиональных требований к своим сотрудникам — это стиль работы Dolphin Street Production.</p>
+          <div class="bio-actions">
+            <button class="read-book"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Смотреть проекты</button>
+            <a class="pdf-link" href="assets/portfolio.pdf" target="_blank" rel="noopener">Портфолио PDF <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <button class="studio-work">Собственные проекты <sup>4</sup><svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="clients" class="section frame">
+      <div class="label-row"><h2>Клиенты<sup id="client-total"></sup></h2>
+      <button class="client-more" aria-expanded="false" aria-controls="clients-all">Все клиенты <svg class="icon"><use href="#plus"/></svg></button></div>
+      <div class="clients" id="featured-clients" aria-label="Избранные клиенты"></div>
+      <div class="clients-all" id="clients-all" hidden></div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="frame">
+      <h2><a href="mailto:welcome@dolphinstreet.ru">Обсудим проект?<svg class="icon"><use href="#out"/></svg></a></h2>
+      <div class="contact-grid">
+        <div class="mail">
+          <a href="mailto:welcome@dolphinstreet.ru">welcome@dolphinstreet.ru</a>
+          <button class="copy" aria-label="Скопировать почту" title="Скопировать почту"><svg class="icon"><use href="#copy"/></svg></button>
+          <span class="feedback" role="status"></span>
+        </div>
+        <a class="phone" href="tel:+74956029692">+7 495 602-96-92</a>
+        <address><a class="address-link" target="_blank" rel="noopener noreferrer" href="https://maps.google.com/?q=55.764973,37.625316">107031, Москва, Большой Кисельный<br>переулок, д. 5, стр. 1 <svg class="icon"><use href="#out"/></svg></a></address>
+      </div>
+      <details class="brief">
+        <summary>Обратная связь <svg class="icon"><use href="#plus"/></svg></summary>
+        <form id="mail-draft" method="dialog">
+          <label>Выберите тему запроса (какие услуги и какую продукцию мы можем вам предоставить):
+            <select name="theme"><option value="">Виды деятельности:</option></select>
+          </label>
+          <label>Имя и отчество:*<input name="first" autocomplete="given-name" required maxlength="100"></label>
+          <label>Фамилия:<input name="last" autocomplete="family-name" maxlength="100"></label>
+          <label>E-mail:*<input type="email" name="email" autocomplete="email" required maxlength="180"></label>
+          <label>Телефон:<input type="tel" name="phone" autocomplete="tel" maxlength="35"></label>
+          <label class="note-text">Комментарии:<textarea name="story" rows="2" placeholder="Задача, сроки, тираж…" maxlength="1200"></textarea></label>
+          <small class="mandatory">* поля, отмеченные звездочкой, обязательны к заполнению</small>
+          <div class="draft-actions"><button type="submit">Подготовить письмо <svg class="icon"><use href="#out"/></svg></button><button type="button" class="copy-request">Скопировать текст <svg class="icon"><use href="#copy"/></svg></button></div>
+          <div class="draft-note"><span>Откроется ваша почтовая программа. Письмо отправляете вы.</span> <span class="draft-status" role="status"></span></div>
+        </form>
+      </details>
+      <details class="brief office">
+        <summary>Как нас найти <svg class="icon"><use href="#plus"/></svg></summary>
+        <div class="doors">
+          <img src="assets/archive/common/house.jpg" loading="lazy" alt="Фасад здания в Большом Кисельном переулке" width="1620" height="1080">
+          <a class="map-link" href="https://maps.google.com/?q=55.764973,37.625316" target="_blank" rel="noopener noreferrer">Москва, Большой Кисельный переулок, д. 5, стр. 1<span>Открыть на карте <svg class="icon"><use href="#out"/></svg></span></a>
+        </div>
+      </details>
+      <div class="studio-links">
+        <a href="assets/portfolio.pdf" target="_blank" rel="noopener">Портфолио PDF</a>
+        <a class="social-vk" href="https://vk.com/dolphinstreet" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+        <a class="social-youtube" href="https://www.youtube.com/channel/UCFVLua8wX5I03IcPSREeNYQ" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a class="social-facebook" href="https://www.facebook.com/pages/Dolphin-Street-Production-LLC/229340900590451" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a class="social-site" href="https://dolphinstreet.ru/" target="_blank" rel="noopener noreferrer">dolphinstreet.ru <svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <div class="end">
+        <a class="brand" href="#top"><img src="assets/brand/mark.svg" width="36" height="36" alt="">Dolphin Street Production LLC</a>
+        <a class="go-up" href="#top">Наверх<svg class="icon"><use href="#up"/></svg></a>
+      </div>
+    </div>
+  
+  </footer>
+
+  <dialog id="object-view" aria-labelledby="object-client object-name" aria-describedby="object-text">
+    <div class="frame obj-head">
+      <button type="button" class="obj-back"><svg class="icon reverse" aria-hidden="true"><use href="#forward"/></svg>К вееру</button>
+      <span class="obj-count" aria-live="polite"><b>01</b><i aria-hidden="true"></i>08</span>
+      <img class="obj-sign" src="assets/archive/commonparts/dsplogo.svg" width="326" height="113" alt="Dolphin Street Production">
+    </div>
+    <div class="frame obj-content">
+      <div class="obj-title">
+        <h2 id="object-client" lang="en"></h2>
+        <h3 id="object-name"></h3>
+      </div>
+      <div class="obj-proof">
+        <p id="object-text"></p>
+        <button type="button" class="obj-photo" aria-label="Рассмотреть фотографии проекта" aria-haspopup="dialog">
+          <img alt="" draggable="false">
+          <span><svg class="icon" aria-hidden="true"><use href="#zoom"/></svg>Фото</span>
+        </button>
+      </div>
+      <section class="obj-studio" aria-label="Рассмотреть работу" data-mode="loading">
+        <div class="obj-label">
+          <svg class="icon" aria-hidden="true"><use href="#obj-cube"/></svg>
+          <span role="status">Загружаем модель…</span>
+          <button type="button" class="obj-info" aria-label="Как воссоздана модель" title="О реконструкции" aria-controls="obj-caption" aria-expanded="false"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 10.4v6.2"/><circle cx="12" cy="7.5" r="1" stroke="none" fill="currentColor"/></svg></button>
+          <div id="obj-caption" hidden><strong></strong><p></p></div>
+        </div>
+        <div class="obj-field">
+          <img class="obj-poster" draggable="false" alt="">
+          <canvas class="obj-canvas" id="object-canvas" tabindex="0" role="application" aria-label="3D-модель" aria-describedby="object-help obj-caption" aria-keyshortcuts="ArrowLeft ArrowRight ArrowDown ArrowUp Home + -"></canvas>
+        </div>
+        <p class="obj-hidden" id="object-help">Перетаскивайте мышью или пальцем. Стрелки поворачивают модель, плюс и минус меняют масштаб. Home возвращает исходный вид.</p>
+        <span class="obj-hidden obj-state" role="status" aria-atomic="true"></span>
+        <div class="obj-actions">
+          <button type="button" class="obj-act" aria-controls="object-canvas" disabled hidden><span></span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path class="obj-open-glyph" d="M7.5 6 1.5 12l6 6M16.5 6l6 6-6 6"/><path class="obj-close-glyph" d="m3 6 6 6-6 6m18-12-6 6 6 6"/></svg></button>
+        <div class="obj-tools" role="group" aria-label="Управление 3D-моделью">
+          <button type="button" data-tool="turn" title="Повернуть на 45° или потянуть за модель"><svg class="icon" aria-hidden="true"><use href="#obj-orbit"/></svg>Повернуть</button>
+          <div class="obj-scale">
+            <button type="button" data-tool="minus" aria-label="Отдалить" title="Отдалить (−)"><svg class="icon" aria-hidden="true"><path d="M4 12h16"/></svg></button>
+            <button type="button" data-tool="plus" title="Приблизить (+)"><span>Приблизить</span><svg class="icon" aria-hidden="true"><use href="#plus"/></svg></button>
+          </div>
+          <button type="button" data-tool="reset" title="Сбросить модель и вернуть исходный ракурс"><svg class="icon" aria-hidden="true"><use href="#obj-reset"/></svg>Сбросить</button>
+        </div>
+        </div>
+        <button type="button" class="obj-other" aria-label="Открыть фотографии проекта">Смотреть фотографии <svg class="icon" aria-hidden="true"><use href="#out"/></svg></button>
+      </section>
+    </div>
+    <div class="frame obj-rail">
+      <button type="button" class="obj-prev" aria-label="Предыдущий проект" title="Предыдущий проект (←)"><svg class="icon reverse" aria-hidden="true"><use href="#forward"/></svg><span>Назад</span></button>
+      <a class="obj-more" href="#project/turandot">О проекте <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      <button type="button" class="obj-next" aria-label="Следующий проект" title="Следующий проект (→)"><span>Дальше</span><svg class="icon" aria-hidden="true"><use href="#forward"/></svg></button>
+    </div>
+  </dialog>
+  <dialog class="album" aria-label="Проекты Dolphin Street">
+    <div class="reader">
+      <div class="toolbar">
+        <div class="signature"><img src="assets/brand/mark.svg" alt="" width="36" height="36">Dolphin Street Production</div>
+        <button class="autoplay"><svg class="icon"><use href="#play"/></svg><span>Автопоказ</span></button>
+        <button class="expand round" aria-label="На весь экран" title="На весь экран"><svg class="icon"><use href="#expand"/></svg></button>
+        <button class="round close" aria-label="Закрыть проект" title="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+      </div>
+      <div class="stage">
+        <div class="spread"></div>
+      </div>
+      <div class="pagebar">
+        <button class="back-all" aria-label="Все проекты"><svg class="icon"><use href="#grid"/></svg><span>Все проекты</span></button>
+        <div class="page-nav">
+          <button class="round" data-turn="-1" aria-label="Предыдущий проект"><svg class="icon reverse"><use href="#forward"/></svg></button>
+          <span aria-live="polite" class="folio"></span>
+          <button class="round" data-turn="1" aria-label="Следующий проект"><svg class="icon"><use href="#forward"/></svg></button>
+        </div>
+        <a class="contact-link" aria-label="Обсудить проект" href="#contacts">Обсудить проект<svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <div class="progress"></div>
+      <div class="credits" hidden>
+        <button class="round end-show" aria-label="Закрыть проект"><svg class="icon"><use href="#close"/></svg></button>
+        <img src="assets/brand/logo.svg" alt="Dolphin Street Production">
+        <a href="mailto:welcome@dolphinstreet.ru">welcome@dolphinstreet.ru</a>
+        <button class="replay"><svg class="icon"><use href="#play"/></svg>Смотреть заново</button>
+      </div>
+    </div>
+  </dialog>
+  <dialog class="viewer" aria-label="Фотографии проекта">
+    <button class="close-photo round" aria-label="Закрыть фотографию"><svg class="icon"><use href="#close"/></svg></button>
+    <div class="photo-frame" role="button" tabindex="0" aria-label="Изменить масштаб"><img alt="" draggable="false"></div>
+    <div class="viewer-bar">
+      <button class="round" data-photo="-1" aria-label="Предыдущее фото"><svg class="icon reverse"><use href="#forward"/></svg></button>
+      <span class="photo-index" aria-live="polite"></span>
+      <button class="round" data-photo="1" aria-label="Следующее фото"><svg class="icon"><use href="#forward"/></svg></button>
+    </div>
+  </dialog>
+
+  <template id="sheet">
+    <div class="page left">
+      <button class="cover" aria-label="Увеличить фотографию">
+        <img alt="" draggable="false">
+        <span class="magnify"><svg class="icon"><use href="#zoom"/></svg></span>
+      </button>
+    </div>
+    <div class="page right">
+      <div class="running"><strong></strong><span></span></div>
+      <div class="case-body" tabindex="0" role="region" aria-label="О проекте">
+      <h3></h3>
+      <p></p>
+      <div class="case-tags"></div>
+      </div>
+      <div class="details"></div>
+      <a class="film" target="_blank" rel="noopener noreferrer" hidden><svg class="icon"><use href="#play"/></svg>Смотреть на YouTube<svg class="icon"><use href="#out"/></svg></a>
+    </div>
+  </template>
+  <noscript><div class="frame js-note">Для интерактивного каталога включите JavaScript или <a href="assets/portfolio.pdf">откройте портфолио в PDF</a>.</div></noscript>
+  <script src="assets/catalog.js"></script>
+  <script>
+const curated = [
+  {
+    id:'turandot', client:'TNT', title:'Маски для «Турандот»', type:'События',
+    cover:'1.jpg', more:['catalog-047.jpg','catalog-048.jpg'], position:'44% 50%',
+    alt:'Театральные маски на оранжевой упаковке TNT',
+    text:'К премьере оперы «Турандот» мы придумали подарок для гостей TNT — традиционные китайские маски. В паре со строгой оранжевой упаковкой особенно заметны детали рисунка и блеск серебристых узоров.'
+  },
+  {
+    id:'dior', client:'Dior', title:'Приглашение на показ', type:'Печать',
+    cover:'detailc73.jpg', position:'38% 50%',
+    alt:'Приглашение Dior с чёрной вуалью и атласной лентой',
+    text:'В приглашении на показ Dior соединили два вида дизайнерской бумаги и полупрозрачную ткань. Использовали тиснение и шелкографию. Чёрную атласную ленту закрепили вручную.'
+  },
+  {
+    id:'japan', client:'Philips', title:'Япония в подарок', type:'Упаковка',
+    cover:'4.jpg', more:['catalog-172.jpg','catalog-173.jpg'], position:'51% 50%',
+    alt:'Подарочный набор Philips с японским чайником и чаем',
+    text:'Японской главой серии «Связь культур и континентов» стал набор с чайником кюсу, чаем и саке. Для открытки и упаковки выбрали рыхлую дизайнерскую бумагу. Тиснение оставляет на ней след, как на свежем снегу.'
+  },
+  {
+    id:'castrol', client:'Castrol', title:'История рекордов', type:'Печать',
+    cover:'5.jpg', position:'28% 50%', more:['catalog-227.jpg','catalog-231.jpg','catalog-229.jpg','detailc2.jpg'],
+    alt:'Архивная реклама и эмблемы на развороте юбилейной книги Castrol',
+    text:'К 115-летию Castrol вместе с партнёром SkyCG разработали концепцию и дизайн юбилейной книги. На её страницах встречаются гоночные афиши, старые объявления и эмблемы разных лет. Мы подготовили издание к печати и выпустили тираж.'
+  },
+  {
+    id:'opera', client:'TNT', title:'Премьера «Травиаты»', type:'События',
+    cover:'catalog-043.jpg', more:['catalog-039.jpg','catalog-040.jpg','detailclient12.jpg'],
+    alt:'Сцена из «Травиаты» в театре «Геликон-опера»',
+    text:'Для гостей TNT прошёл специальный показ «Травиаты» в театре «Геликон-опера». Мы отвечали за то, с чем зрители встречались до начала спектакля, — электронную регистрацию, фотозону и подарки.'
+  },
+  {
+    id:'aero', client:'Аэрофлот', title:'Быть на высоте', type:'Печать',
+    cover:'catalog-222.jpg', position:'24% 50%', more:['catalog-221.jpg','detailc81.jpg'],
+    alt:'Портрет героя и его воспоминания на развороте книги «Быть на высоте»',
+    text:'Чтобы рассказать историю «Аэрофлота» голосами его ветеранов, мы записали сотни часов интервью. Снимали видео и портреты, собирали архив. Так появилась Книга памяти, где рядом с фотографиями героев напечатаны их воспоминания.'
+  },
+  {
+    id:'cbre', client:'CBRE', title:'Вечер «Кандидат»', type:'События',
+    cover:'detailc14.jpg', more:['p70.jpg'], position:'35% 50%',
+    alt:'Зелёные экраны со знаком в форме сердца на сцене CBRE',
+    text:'Сердце стало знаком партнёрского вечера CBRE. Мы придумали слоган, подготовили приглашения и оформили площадку. Вечером брали интервью у гостей, монтировали ролик и транслировали видео в зале и на фасаде.'
+  },
+  {
+    id:'lamoda', client:'Lamoda', title:'Карта лояльности', type:'Печать',
+    cover:'detailc52.jpg', more:['p81.jpg'], position:'61% 50%',
+    alt:'Чёрная карта лояльности Lamoda и конверт',
+    text:'Тонкие белые буквы на чёрном картоне должны были читаться с первого взгляда. Для плотного слоя краски и чёткого рисунка выбрали шелкографию. По размеру карты вырубили маленький чёрный конверт.'
+  },
+  {
+    id:'volvo', client:'Volvo Trucks', title:'Подарки для Comtrans', type:'Упаковка',
+    cover:'p56.jpg', more:['catalog-081.jpg','detailclient56.jpg'],
+    alt:'Блокнот и аккумулятор в коробке Volvo Trucks',
+    text:'К выставке Comtrans 2019 собрали для Volvo Trucks набор с блокнотом и внешним аккумулятором. Внутри жёсткой коробки каждый предмет лежит в своём углублении. Снаружи — съёмная обложка в стиле выставки.'
+  },
+  {
+    id:'book', client:'Dolphin Street', title:'Книга жизни', type:'Печать',
+    cover:'catalog-152.jpg', more:['catalog-153.jpg','detailclient52.jpg'],
+    alt:'Тканевый переплёт книги с изображением неба',
+    text:'Для авторского издания выбрали тканевую обложку с тиснением и шитый переплёт с круглым корешком. Две закладки помогают держать под рукой сразу несколько страниц. Каждый экземпляр упаковали отдельно.'
+  },
+  {
+    id:'tnt', client:'TNT', title:'Новогодний набор', type:'Упаковка',
+    cover:'3.jpg', more:['detailc16.jpg','p63.jpg'], position:'66% 50%',
+    alt:'Оранжевый ежедневник с тиснением и бумажная гирлянда TNT',
+    text:'Для TNT сделали ежедневник в мягкой обложке из двухслойной кожи. В пару к нему напечатали шелкографией гирлянду из картонных оленей и саней. Для неё придумали отдельную коробку с бронзовым тиснением.'
+  },
+  {
+    id:'philips', client:'Philips', title:'Смартфон Philips S318', type:'Видео',
+    cover:'p88.jpg', video:'https://www.youtube.com/watch?v=KyR8gOVl9cE',
+    alt:'Кадр из ролика со смартфоном Philips S318',
+    text:'Для презентации смартфона Philips S318 создали рекламные ролики на двух языках — русском и английском. В портфолио студии можно посмотреть русскую версию.'
+  },
+  {
+    id:'vbrr', client:'ВБРР', title:'Private Banking', type:'Упаковка',
+    cover:'p77.jpg', more:['catalog-248.jpg','detailclient77.jpg'],
+    alt:'Чёрная коробка ВБРР с серебристым тиснением',
+    text:'Для премиальных клиентов банка разработали коробку с двойным дном. Снаружи использовали дизайнерскую бумагу с фактурой кожи, внутри — чёрный бархат. Логотип нанесли тиснением матовым серебром.'
+  },
+  {
+    id:'flute', client:'TNT', title:'Волшебная флейта', type:'События',
+    cover:'catalog-045.jpg', more:['catalog-044.jpg','detailc69.jpg'],
+    alt:'Деревянная флейта в подарочном чехле с принтом',
+    text:'Что подарить гостям премьеры «Волшебной флейты» Моцарта? Мы выбрали настоящую флейту. Для каждого инструмента сшили чехол с рисунком в стиле вечера в театре «Геликон-опера».'
+  },
+  {
+    id:'rotec', client:'Ротек', title:'Природа совершенства', type:'Печать',
+    cover:'catalog-364.jpg', more:['catalog-365.jpg','catalog-366.jpg'],
+    alt:'Образ турбины в печатной серии «Ротек»',
+    text:'Для компании «Ротек» мы разработали серию образов и слоганов. В основе этого сюжета — ритм лопаток турбины. Графику адаптировали для рекламных и корпоративных материалов.'
+  },
+  {
+    id:'finval', client:'Финвал', title:'Стенд площадью 750 м²', type:'События',
+    cover:'catalog-305.jpg', more:['catalog-306.jpg','catalog-307.jpg','catalog-308.jpg'],
+    alt:'Подвесная конструкция стенда «Финвал» на выставке «Металлообработка»',
+    text:'Для компании «Финвал» придумали, спроектировали и построили стенд на выставке «Металлообработка». Его площадь — 750 квадратных метров. Над экспозицией подвесили кольцо с названием компании.'
+  }
+];
+const photos = {"1.jpg": "assets/selection/1.jpg", "3.jpg": "assets/selection/3.jpg", "4.jpg": "assets/selection/4.jpg", "5.jpg": "assets/selection/5.jpg", "catalog-039.jpg": "assets/selection/catalog-039.jpg", "catalog-040.jpg": "assets/selection/catalog-040.jpg", "catalog-043.jpg": "assets/selection/catalog-043.jpg", "catalog-044.jpg": "assets/selection/catalog-044.jpg", "catalog-045.jpg": "assets/selection/catalog-045.jpg", "catalog-047.jpg": "assets/selection/catalog-047.jpg", "catalog-048.jpg": "assets/selection/catalog-048.jpg", "catalog-081.jpg": "assets/selection/catalog-081.jpg", "catalog-152.jpg": "assets/selection/catalog-152.jpg", "catalog-153.jpg": "assets/selection/catalog-153.jpg", "catalog-172.jpg": "assets/selection/catalog-172.jpg", "catalog-173.jpg": "assets/selection/catalog-173.jpg", "catalog-221.jpg": "assets/selection/catalog-221.jpg", "catalog-222.jpg": "assets/selection/catalog-222.jpg", "catalog-227.jpg": "assets/selection/catalog-227.jpg", "catalog-229.jpg": "assets/selection/catalog-229.jpg", "catalog-231.jpg": "assets/selection/catalog-231.jpg", "catalog-248.jpg": "assets/selection/catalog-248.jpg", "catalog-305.jpg": "assets/selection/catalog-305.jpg", "catalog-306.jpg": "assets/selection/catalog-306.jpg", "catalog-307.jpg": "assets/selection/catalog-307.jpg", "catalog-308.jpg": "assets/selection/catalog-308.jpg", "catalog-364.jpg": "assets/selection/catalog-364.jpg", "catalog-365.jpg": "assets/selection/catalog-365.jpg", "catalog-366.jpg": "assets/selection/catalog-366.jpg", "detailc14.jpg": "assets/selection/detailc14.jpg", "detailc16.jpg": "assets/selection/detailc16.jpg", "detailc2.jpg": "assets/selection/detailc2.jpg", "detailc52.jpg": "assets/selection/detailc52.jpg", "detailc69.jpg": "assets/selection/detailc69.jpg", "detailc73.jpg": "assets/selection/detailc73.jpg", "detailc81.jpg": "assets/selection/detailc81.jpg", "detailclient12.jpg": "assets/selection/detailclient12.jpg", "detailclient52.jpg": "assets/selection/detailclient52.jpg", "detailclient56.jpg": "assets/selection/detailclient56.jpg", "detailclient77.jpg": "assets/selection/detailclient77.jpg", "p56.jpg": "assets/selection/p56.jpg", "p63.jpg": "assets/selection/p63.jpg", "p70.jpg": "assets/selection/p70.jpg", "p77.jpg": "assets/selection/p77.jpg", "p81.jpg": "assets/selection/p81.jpg", "p88.jpg": "assets/selection/p88.jpg"};
+photos['catalog-210.jpg']='assets/selection/catalog-210.jpg';
+const archive = window.DOLPHIN;
+const selectionIds = {turandot:11, dior:73, japan:9, castrol:2, opera:72, aero:81, cbre:14, lamoda:52, volvo:68, book:67, tnt:16, philips:8, vbrr:12, flute:69, rotec:42, finval:32};
+const original = new Map(archive.works.map(item => [item.id,item]));
+const highlight = new Map(curated.map(item => [selectionIds[item.id],item]));
+const serviceNames = ['', 'Дизайн','Печать','Видео','Нейминг','Книги','События','Подарки','Веб'];
+const fullNames = ['', 'Брендинг и дизайн','Полиграфия','Видеопродакшн','Нейминг','Издание книг','События и выставки','Упаковка и подарки','Веб-проекты'];
+const readPath = path => archive.files?.[path] || (path ? 'assets/archive/' + path : '');
+const indexText = value => String(value || '').toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/[^a-zа-я0-9]+/g,' ').trim();
+const byClient = new Map(archive.clients.map(c => [c.id,c]));
+const byCategory = new Map(archive.categories.map(c => [c.id,c]));
+const frontPage=[11,73,2,81,42,25,94,64,68,32,98,103];
+const projects = [...new Set([...frontPage,...Object.values(selectionIds),...original.keys()])].map(id => {
+  const work = original.get(id), pick = highlight.get(id);
+  if (!work) return null;
+  const cover = work.id===25 ? 'catalog-210.jpg' : (pick?.cover || work.square || work.cover || work.image);
+  const large = work.image || work.cover;
+  const service = [3,6,5,4,8,7,2,1].find(i => work.serviceIds.includes(i));
+  const client=work.client;
+  const title=work.title;
+  const info=work.description;
+  const shortTitle=pick?.title||title;
+  if (work.cover) photos[work.cover] = readPath(work.cover);
+  if (work.image) photos[work.image] = readPath(work.image);
+  for (const file of work.pictureFiles) photos[file]=readPath(file);
+  const wideShot = archive.gallery[[11,7,16,9,2].indexOf(work.id)];
+  if (wideShot) photos[wideShot]=readPath(wideShot);
+  const album=[cover,...(pick?.more || []),wideShot,large,work.square,work.video&&work.wide].filter(Boolean);
+  const seen = new Set();
+  const images = album.filter(name => {
+    const src = photos[name];
+    const key = archive.digests?.[name] || src;
+    if (!src || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return {
+    ...work, id:pick?.id || 'work-'+id, workId:id, client, title, type:pick?.type || serviceNames[service],
+    cover, images, position:pick?.position || '50% 50%', alt:pick?.alt || [client,title].join(' · '),
+    text:info, shortTitle,
+    search:indexText([client,pick?.client,title,shortTitle,info,...work.categories,...work.services,...work.serviceIds.map(i=>fullNames[i])].join(' ')),
+    video:work.video || pick?.video || '', featured:!!pick,
+  };
+}).filter(Boolean);
+const projectsById = new Map(projects.flatMap(item=>[[item.id,item],['work-'+item.workId,item],[String(item.workId),item]]));
+
+const $ = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+const byId = id => projectsById.get(String(id));
+const number = n => String(n).padStart(2,'0');
+const reduced = typeof Element.prototype.animate === 'function'
+  ? matchMedia('(prefers-reduced-motion: reduce)')
+  : {matches:true, addEventListener(){}, removeEventListener(){}};
+const projectLink = project => '#project/' + project.id;
+const icon = name => '<svg class="icon" aria-hidden="true"><use href="#'+name+'"/></svg>';
+const photoNames = item => item.images;
+
+function setPhoto(img,item) {
+  img.src = photos[item.cover];
+  img.alt = item.alt;
+  img.style.objectPosition = item.position || '50% 50%';
+  img.draggable = false;
+}
+
+function bindSwipe(element, callback) {
+  let drag = null;
+  let suppress = false;
+  element.addEventListener('pointerdown', event => {
+    if (event.button !== 0 || !event.isPrimary) return;
+    drag = {x:event.clientX, y:event.clientY};
+    suppress = false;
+  });
+  element.addEventListener('pointercancel', () => {drag=null});
+  element.addEventListener('pointerup', event => {
+    if (!drag) return;
+    const dx = event.clientX - drag.x;
+    const dy = event.clientY - drag.y;
+    drag = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      suppress = true;
+      callback(dx < 0 ? 1 : -1);
+    }
+  });
+  element.addEventListener('click', event => {
+    if (!suppress || !event.detail) return;
+    event.preventDefault();
+    event.stopPropagation();
+    suppress = false;
+  },true);
+}
+
+// Eight unique prints in the same order as the studio's leading projects.
+const printData = [
+  {work:11,position:'45% 50%'},
+  {work:73,position:'54% 50%'},
+  {work:2, position:'39% 50%'},
+  {work:81,position:'40% 50%'},
+  {work:42,position:'52% 50%'},
+  {work:25,position:'46% 50%'},
+  {work:94,},
+  {work:64,position:'50% 50%'}
+];
+const deck = printData.map(plate=>byId(plate.work));
+const fan = $('.fan');
+const caption = $('.selected');
+let active = 0;
+const prints = deck.map((item,index) => {
+  const button = document.createElement('button');
+  button.className = 'print';
+  const record=printData[index];
+  button.innerHTML = '<span class="paper"><img alt=""></span>';
+  const image = button.querySelector('img');
+  image.decoding = 'async';
+  image.fetchPriority = index===0 ? 'high' : 'auto';
+  setPhoto(image,item);
+  if(record.position)image.style.objectPosition=record.position;
+  image.decode().catch(() => {});
+  button.onclick = () => {
+    if (index === active) location.hash = projectLink(item);
+    else arrange(index);
+  };
+  fan.append(button);
+  return button;
+});
+
+// The index can go past either end. Only photos hidden beyond the edges wrap.
+const wrapSlot = distance => distance - deck.length * Math.round(distance / deck.length);
+const phoneFan = matchMedia('(max-width:600px)');
+const tabletFan = matchMedia('(max-width:800px)');
+let fanTarget = 0;
+let fanMotion;
+let captionMotion;
+function smoothStep(value) {
+  const t = Math.max(0, Math.min(1, value));
+  return t * t * (3 - 2 * t);
+}
+
+// A smooth curve through the front, shoulder and outer edge of the fan.
+// At half a turn the two leading prints meet along their inner edges.
+function fanBend(distance) {
+  if (distance >= 1.5) return 0;
+  const t = (distance * 2) % 1;
+  if (distance < .5) return t * (1 + t * (1 - t));
+  if (distance < 1) return 1 - t * t * (2.5 - 1.5 * t);
+  return -.5 * t * (1 - t) ** 2;
+}
+function fanPose(index, {position, open:phase, lean = 0}) {
+  const stride = phoneFan.matches ? 49/63.5 : tabletFan.matches ? 33/45 : .7;
+  const angle = phoneFan.matches ? 9 : tabletFan.matches ? 8 : 6.7;
+  const slot = wrapSlot(index - position);
+  const d = Math.abs(slot);
+  const bend = fanBend(d);
+  // The stack rises first. The outer pair follows the inner pair down the arc.
+  const rise = Math.max(0, 1 - phase / .6) ** 3;
+  const progress = Math.min(1, Math.max(0, (phase - .16 - .045 * d) / .75));
+  const open = phase === 1 ? 1 : 1 - (1 + 4 * progress) * (1 - progress) ** 4;
+  const x = -50 + 100 * Math.sign(slot) * open * (stride * d + (.477 - stride / 2) * bend);
+  // Lift the approaching print and tuck the previous one beneath the arc.
+  // At the handover their edges remain parallel, even when reversing direction.
+  const hinge = Math.max(0, bend);
+  const lift = lean * slot * hinge;
+  const y = 6 + 13 * rise + open * (d * d * (2.5 + .7 * d) - 6.7 * lift - 6);
+  const tilt = -6 * rise + open * (angle * slot * (1 - hinge) - 3.25 * lean * hinge);
+  const scale = .91 - .06 * rise + open * (.09 - .076 * d - .01 * hinge + .042 * lift);
+  // Keep the side buttons in front of the fan's own hit plane.
+  const z = 128 - 32 * d;
+  return {
+    transform: 'translate3d(' + x.toFixed(4) + '%, ' + y.toFixed(4) + '%, ' + z.toFixed(3) + 'px) rotate(' + tilt.toFixed(3) + 'deg) scale(' + scale.toFixed(5) + ')',
+    opacity: 1 - smoothStep((d - 2.12) / .76)
+  };
+}
+function currentFan() {
+  if (!fanMotion) return {position:fanTarget, velocity:0, open:1};
+  const {tracks, sample, duration} = fanMotion;
+  return sample(Math.min(1, (tracks[0].currentTime || 0) / duration));
+}
+function animateFan(from, quiet = false) {
+  if (fanMotion) {
+    for (const track of fanMotion.tracks) track.cancel();
+    fanMotion = null;
+  }
+  const delta = fanTarget - from.position;
+  const distance = Math.abs(delta);
+  const start = from.open < 1 && distance < .001;
+  const end = {position:fanTarget, open:1};
+  prints.forEach((card, i) => Object.assign(card.style, fanPose(i, end)));
+  if (quiet || reduced.matches || !Element.prototype.animate || (!start && distance < .001)) {
+    fan.classList.remove('moving');
+    captionMotion?.cancel();
+    return;
+  }
+
+  // Carry momentum from an interrupted turn into the new path, easing to rest.
+  const duration = start ? 1370 : 600 * Math.min(1, Math.sqrt(distance)) + 185 * Math.max(0, distance - 1);
+  const speed = start ? 0 : Math.max(-1, Math.min(2.6, from.velocity * duration / delta));
+  const lead = 1.6 * (1 - Math.max(0, speed) / 2.6);
+  const sample = t => {
+    const rest = 1 - t;
+    const travel = t*t*(3 - 2*t) + (speed + lead*t)*t*rest*rest;
+    const slope = 6*t*rest + speed*rest*(1 - 3*t) + 2*lead*t*rest*(1 - 2*t);
+    const velocity = delta * slope / duration;
+    const lean = Math.sign(velocity) * smoothStep(Math.abs(velocity) / .0026);
+    const initialLean = from.lean || 0;
+    return {
+      position:from.position + delta * travel,
+      velocity,
+      lean:initialLean + (lean - initialLean) * smoothStep(t * Math.max(1, duration / 105)),
+      open:start ? from.open + (1 - from.open) * t : 1 - (1 - from.open) * rest ** 4
+    };
+  };
+
+  // Give the browser the entire path once. It interpolates transform and opacity
+  // on the display timeline without any per-frame DOM writes or style reads.
+  const segments = Math.max(10, Math.ceil(duration / 24));
+  const path = Array.from({length:segments + 1}, (_, i) => sample(i / segments));
+  fan.classList.add('moving');
+  const tracks = prints.map((card, i) => card.animate(
+    path.map(state => fanPose(i, state)), {duration, easing:'linear', fill:'backwards'}
+  ));
+  fanMotion = {tracks, duration, sample};
+  tracks[0].onfinish = () => {
+    if (fanMotion?.tracks !== tracks) return;
+    fanMotion = null;
+    fan.classList.remove('moving');
+  };
+}
+function arrange(index, from = currentFan(), quiet = false) {
+  const step = wrapSlot(index - active);
+  fanTarget += step;
+  active = (index + deck.length) % deck.length;
+  $('.count i').style.setProperty('--position', (100*(active+1)/deck.length)+'%');
+  if (step && typeof untilt==='function') untilt();
+  const item = deck[active];
+  prints.forEach((print,i) => {
+    const slot = wrapSlot(i - active);
+    print.dataset.slot = slot;
+    print.setAttribute("aria-hidden",String(Math.abs(slot)>2));
+    print.setAttribute('aria-label',(slot===0?'Рассмотреть в 3D':'Вывести в центр')+' — '+deck[i].client+', '+deck[i].shortTitle);
+    if (slot===0) {
+      print.setAttribute('aria-haspopup','dialog');print.setAttribute('aria-controls','object-view');
+    }else{
+      print.removeAttribute('aria-haspopup');print.removeAttribute('aria-controls');
+    }
+    print.tabIndex = slot === 0 ? 0 : -1;
+  });
+  $('.count b').textContent = number(active+1);
+  $('.open-proof').href = projectLink(item);
+  $('.open-proof').setAttribute('aria-label','Рассмотреть в 3D: '+item.client+', '+item.shortTitle);
+  caption.querySelector('strong').textContent = item.client;
+  caption.querySelector("span").textContent = item.shortTitle.replace("2013-2017","2013–2017");
+  if (step && !quiet && !reduced.matches) {
+    captionMotion?.cancel();
+    captionMotion = caption.animate([{opacity:.64,transform:'translateY(3px)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});
+  }
+  animateFan(from, quiet);
+}
+function enterStudio() {
+  const root = document.documentElement;
+  const intro = root.classList.contains('intro-pending') && !reduced.matches;
+  root.classList.remove('intro-pending');
+  arrange(0, {position:0, velocity:0, open:intro ? 0 : 1});
+  if (!intro || !fanMotion) return;
+
+  const entrance = [];
+  function reveal(selector, transform, delay, duration, opacity = 0) {
+    for (const element of all(selector)) {
+      entrance.push(element.animate(
+        [{transform, opacity}, {transform:'none', opacity:1}],
+        {delay, duration, fill:'backwards', easing:'cubic-bezier(.21,.76,.21,1)'}
+      ));
+    }
+  }
+  reveal('.bar .brand', 'translateY(-5px) rotate(-5deg) scale(.92)', 0, 580, .8);
+  reveal('.bar nav, .bar .action, .bar .burger', 'translateY(-9px)', 40, 570);
+  reveal('h1 span:first-child', 'translateY(112%) rotate(2.5deg)', 10, 810, .45);
+  reveal('h1 span:last-child', 'translateY(112%) rotate(2.5deg)', 115, 810, .45);
+  reveal('.print-intro', 'translateY(17px)', 205, 640);
+  reveal('.showcase', 'none', 85, 320);
+  reveal('.deck-nav', 'translateY(13px)', 470, 600);
+
+  // A tab opened in the background should begin when it first becomes visible.
+  const tracks = [...entrance, ...fanMotion.tracks];
+  if (document.hidden) {
+    tracks.forEach(track => track.pause());
+    document.addEventListener('visibilitychange', () => {
+      for (const track of tracks) if (track.playState === 'paused') track.play();
+    }, {once:true});
+  }
+  const finish = () => entrance.forEach(track => track.finish());
+  reduced.addEventListener('change', finish, {once:true});
+  Promise.allSettled(tracks.map(track => track.finished)).then(() => {
+    reduced.removeEventListener('change', finish);
+  });
+}
+enterStudio();
+for (const query of [reduced, phoneFan, tabletFan]) {
+  query.addEventListener('change', () => animateFan(currentFan()));
+}
+for (const el of all('[data-deck]')) el.onclick = () => arrange(active + Number(el.dataset.deck));
+bindSwipe(fan, delta => arrange(active + delta));
+
+const gallery = $('.gallery');
+const more = $('.more');
+const showAll = $('.show-all');
+const input = $('#query');
+const narrow = $('#narrow');
+const facets = $('#facets');
+const category = $('#category');
+const client = $('#client');
+const summary = $('.selection-summary');
+const galleryTab = $('.filters');
+const state = {service:0,category:0,client:0,query:'',mode:'grid',limit:12};
+let visibleList = projects;
+let collection = projects;
+let chosenCollection = null;
+const reveal = !reduced.matches && 'IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+  for (const entry of entries) if(entry.isIntersecting) {
+    if (!reduced.matches && entry.boundingClientRect.top > 0) {
+      entry.target.animate([{opacity:.32,transform:'translateY(17px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:485,easing:'cubic-bezier(.15,.83,.3,1)'});
+    }
+    reveal.unobserve(entry.target);
+  }
+}, {threshold:0.03}) : null;
+function tag(name, className='', text='') {
+  const node=document.createElement(name);
+  if (className) node.className = className;
+  if (text) node.textContent=text;
+  return node;
+}
+function arrowButton(label,name='out') {
+  const b=tag('button','',label);
+  b.insertAdjacentHTML('beforeend',icon(name));
+  return b;
+}
+function word(n,a,b,c) { const i=n%100,k=n%10; return (i>=11&&i<=19)?c:k===1?a:k>1&&k<5?b:c; }
+function plural(n) { return n+' '+word(n,'проект','проекта','проектов'); }
+function option(text,value){ return new Option(text,String(value)); }
+function initBrowse() {
+  for (const service of [{id:0,name:'Все'},...archive.services]) {
+    const b=tag('button','', serviceNames[service.id] || service.name);
+    b.dataset.service=service.id;
+    b.title=service.name;
+    b.setAttribute('aria-pressed',String(service.id===0));
+    b.onclick=()=>{
+      state.service=service.id; state.category=0;
+      if (!service.id) {state.client=0;state.query='';input.value='';client.value='';}
+      rebuildCategories();
+      refresh();
+    };
+    galleryTab.append(b);
+  }
+  rebuildCategories();
+  for (const c of archive.clients.filter(c=>c.id!==67)) client.add(option(c.name+' · '+countClient(c.id), c.id));
+}
+function countClient(id) { return projects.filter(w=>w.clientId===id).length; }
+function rebuildCategories() {
+  category.replaceChildren(option('Все категории',''));
+  for (const s of archive.services) {
+    if (state.service && s.id!==state.service) continue;
+    const group=tag('optgroup');group.label=fullNames[s.id];
+    for (const c of archive.categories.filter(c=>c.serviceId===s.id)) group.append(option(c.name,c.id));
+    category.append(group);
+  }
+  category.value=state.category||'';
+}
+function toggleFilters(show) {
+  facets.hidden=!show;narrow.setAttribute('aria-expanded',String(show));summary.hidden=(show&&state.client!==67)||(!state.category&&!state.client);
+  if(show && !reduced.matches)facets.animate([{opacity:.2,transform:'translateY(-5px)'},{opacity:1,transform:'none'}],{duration:280,easing:'ease-out'});
+}
+narrow.onclick=()=>toggleFilters(facets.hidden);
+input.addEventListener('input',()=>{state.query=input.value;refresh()});
+input.addEventListener('keydown',e=>{if(e.key==='Escape'){ e.stopPropagation(); input.value='';state.query='';refresh(); }});
+category.onchange=()=>{state.category=Number(category.value);refresh()};
+client.onchange=()=>{state.client=Number(client.value);refresh()};
+for (const el of all('.clear-filters,.selection-summary button')) el.onclick=()=>resetCatalog();
+function resetCatalog() {
+  Object.assign(state,{client:0,service:0,category:0,query:'',limit:12});
+  client.value='';input.value='';rebuildCategories();refresh();
+}
+function browseBy(params) {
+  Object.assign(state,{client:0,service:0,category:0,query:'',limit:12},params);
+  if (state.category) state.service = byCategory.get(state.category)?.serviceId || 0;
+  input.value=state.query;client.value=state.client===67?'':state.client||'';rebuildCategories();
+  toggleFilters(false);refresh();
+  if (album.open)exitBook();
+  returnURL='';
+  history.replaceState(null,'','#projects');
+  focusProjects();
+  if(state.service){
+    const button=galleryTab.querySelector('[aria-pressed=true]');
+    if(button){
+      const offset=button.getBoundingClientRect().left-galleryTab.getBoundingClientRect().left;
+      galleryTab.scrollLeft=Math.max(0,galleryTab.scrollLeft+offset-12);
+    }
+  }
+}
+// Cover choices made against the studio's photographs and printed portfolio.
+// The full project pages retain all source names, copy, thumbnails and videos.
+const covers = {
+  11:['1.jpg','50% 50%'],
+  73:[byId(73).image,'50% 50%'],
+  2:['5.jpg','48% 49%'],
+  81:['catalog-222.jpg','35% 48%'],
+  42:['catalog-364.jpg','50% 54%'],
+  25:['catalog-210.jpg','48% 54%'],
+  94:[byId(94).square,'50% 61%'],
+  64:[byId(64).square,'50% 50%'],
+  68:['p56.jpg','50% 47%'],
+  32:['catalog-306.jpg','50% 50%'],
+  98:[byId(98).wide,'54% 50%'],
+  103:[byId(103).square,'50% 48%'],
+};
+const printableName = name => name.replace(/“([^”]+)”/g,'«$1»').replace(/"([^"]+)"/g,'«$1»').replace('2013-2017','2013–2017');
+function card(item,index) {
+  const a=tag('a','work');
+  a.href=projectLink(item);a.dataset.work=item.id;a.dataset.workId=item.workId;
+  const art=tag('div','art');const img=new Image();
+  img.loading='lazy';img.decoding='async';img.alt=item.alt;img.draggable=false;
+  const custom=covers[item.workId];
+  if(custom){
+    img.src=photos[custom[0]];
+    img.style.objectPosition=custom[1];
+  } else {
+    setPhoto(img,item);
+    if(!item.featured&&state.mode==='grid'&&[0,3].includes(index%4)) {
+      const picture=tag('picture'),wide=tag('source');
+      wide.media='(min-width:601px)';
+      wide.srcset=photos[item.wide] || photos[item.cover];
+      picture.append(wide,img);art.append(picture);
+    }
+  }
+  if(!art.childElementCount)art.append(img);
+  if(item.video){const badge=tag('span','play video-badge');badge.innerHTML=icon('play');art.append(badge);}
+  const title=printableName(item.title);
+  a.append(art,tag('strong','',item.client),tag('span','subject',title),tag('span','category',item.type));
+  a.insertAdjacentHTML('beforeend',icon('out'));
+  if(state.mode==='sheet'){
+    a.setAttribute('aria-label',item.client+' — '+title);
+    a.title=title;
+    a.dataset.no=number(index+1);
+  }
+  a.onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey)chosenCollection=visibleList};
+  return a;
+}
+function refresh(reset=true, append=false) {
+  if(reset)state.limit=12;
+  const search=indexText(state.query).split(' ').filter(Boolean);
+  visibleList=projects.filter(item=>
+    (!state.service||item.serviceIds.includes(state.service)) &&
+    (!state.category||item.categoryIds.includes(state.category)) &&
+    (!state.client||item.clientId===state.client) &&
+    search.every(part=>item.search.includes(part)));
+  const total=visibleList.length;
+  const limit=state.mode==='list'?total:Math.min(state.limit,total);
+  for (const b of all('.filters button')) b.setAttribute('aria-pressed',String(+b.dataset.service===state.service));
+  for (const b of all('[data-layout]')) b.setAttribute('aria-pressed',String(b.dataset.layout===state.mode));
+  const selected=[byCategory.get(state.category)?.name,state.client===67?'Собственные проекты':byClient.get(state.client)?.name].filter(Boolean);
+  summary.hidden=!selected.length || (!facets.hidden && state.client!==67);
+  summary.querySelector('span').textContent=selected.join(' / ');
+  narrow.querySelector('sup').hidden=!selected.length;
+  narrow.querySelector('sup').textContent=selected.length;
+  const activeTab=galleryTab.querySelector('[aria-pressed=true]');
+  if(activeTab && reset){
+    const sel=activeTab.getBoundingClientRect(), row=galleryTab.getBoundingClientRect();
+    if(sel.left < row.left || sel.right > row.right-16 || !state.service)
+      galleryTab.scrollTo({left:state.service ? galleryTab.scrollLeft+sel.left-row.left-12 : 0,behavior:reduced.matches?'auto':'smooth'});
+  }
+  $('#total').textContent=String(total);
+  $('#results').textContent='Найдено: '+plural(total)+'. На странице: '+limit+'.';
+  $('.empty').hidden=!!total;
+  gallery.classList.toggle('listing',state.mode==='list');
+  gallery.classList.toggle('proof',state.mode==='sheet');
+  gallery.classList.toggle('opening',state.mode==='grid'&&total===projects.length);
+  $('.proof-header').hidden=state.mode!=='sheet'||!total;
+  $('.sheet-count').textContent='DS / 01–'+number(limit);
+  if(!append){reveal?.disconnect();gallery.replaceChildren()}
+  const additions=document.createDocumentFragment();
+  for(const item of visibleList.slice(append?gallery.children.length:0,limit)){
+    const index=visibleList.indexOf(item);
+    const a=card(item,index);
+    additions.append(a);reveal?.observe(a);
+  }
+  gallery.append(additions);
+  more.parentElement.hidden=limit>=total;
+  more.querySelector('span').textContent='Ещё '+plural(Math.min(12,total-limit));
+  showAll.hidden=total-limit<=12;
+  showAll.textContent='Показать все '+total;
+}
+function extend(all=false) {
+  const prev=gallery.children.length;
+  state.limit=all?visibleList.length:state.limit+12;
+  refresh(false,true);
+  const first=gallery.children[prev];
+  if(first) {first.focus({preventScroll:true});first.scrollIntoView({block:'nearest'});}
+}
+more.onclick=()=>extend();showAll.onclick=()=>extend(true);
+// Keep a single ordered collection behind all three presentations.
+for(const el of all('[data-layout]')) el.onclick=()=>{
+  if(state.mode===el.dataset.layout)return;
+  state.mode=el.dataset.layout;
+  const old=Array.from(gallery.children).slice(0,12).map(x=>x.querySelector('.art').getBoundingClientRect());
+  refresh(false);
+  if(reduced.matches||!Element.prototype.animate)return;
+  const grid=Array.from(gallery.children).slice(0,12).map(x=>x.querySelector('.art'));
+  const boxes=grid.map(x=>x.getBoundingClientRect());
+  grid.forEach((photo,i)=>{
+    const a=old[i],b=boxes[i];
+    if(!a?.width||!a.height||!b.width||!b.height||b.top>innerHeight*1.35)return;
+    const dx=Math.round(a.left-b.left),dy=Math.round(a.top-b.top);
+    const sx=Math.max(.15,Math.min(3,a.width/b.width)),sy=Math.max(.15,Math.min(3,a.height/b.height));
+    const entered=a.top<innerHeight*1.12;
+    const from=entered?'translate('+dx+'px,'+dy+'px) scale('+sx+','+sy+')':'translateY(25px) rotate('+(i%2===0?2:-2)+'deg) scale(.93)';
+    photo.animate([
+      {transformOrigin:'left top',transform:from,opacity:entered ? .68 : 0},
+      {transformOrigin:'left top',transform:'none',opacity:1}
+    ],{duration:480,easing:'cubic-bezier(.17,.8,.2,1)',delay:i*16,fill:'backwards'});
+  });
+};
+const editionRoot=$('#projects');
+function focusProjects() {
+  editionRoot.scrollIntoView({block:'start'});
+  editionRoot.focus({preventScroll:true});
+}
+initBrowse();
+refresh();
+for(const link of all('#menu a[href="#projects"],.skip-main')){
+  link.addEventListener('click',event=>{
+    if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    event.preventDefault();
+    if(location.hash!=='#projects')history.pushState(null,'','#projects');
+    if(state.service||state.category||state.client||state.query)resetCatalog();
+    toggleFilters(false);focusProjects();
+  });
+}
+for(const node of all('.offer-case'))node.onclick=e=>{
+  if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey)chosenCollection=projects;
+};
+for(const b of all('.service-tag'))b.onclick=()=>browseBy({category:Number(b.dataset.category)});
+for(const b of all('.service-next'))b.onclick=()=>browseBy({service:Number(b.dataset.offer)});
+$('.studio-work').onclick=()=>browseBy({client:67});
+
+function addClients() {
+  const featured=[73,81,8,72,52,71], other=archive.clients.filter(c=>c.id!==67&&!featured.includes(c.id));
+  $('#client-total').textContent=number(archive.clients.filter(c=>c.id!==67).length);
+  for(const c of [...featured.map(id=>byClient.get(id)).filter(Boolean),...other]) {
+    const picked=featured.includes(c.id);
+    const el=tag('button','client-logo');
+    el.setAttribute('aria-label',c.name+': '+plural(countClient(c.id)));
+    el.title=c.name+' · '+plural(countClient(c.id));
+    const image=new Image();image.loading='lazy';image.alt=c.name;
+    image.onerror=()=>image.replaceWith(tag('span','fallback-logo',c.name));
+    image.src=readPath(c.logo);el.append(image);
+    const label=tag('small','',c.name);label.insertAdjacentHTML('beforeend',icon('out'));el.append(label);
+    el.onclick=()=>browseBy({client:c.id});
+    (picked?$('#featured-clients'):$('#clients-all')).append(el);
+  }
+  const b=$('.client-more'), otherLogos=$('#clients-all');
+  b.onclick=()=>{
+    const open=otherLogos.hidden;
+    otherLogos.hidden=!open;b.setAttribute('aria-expanded',String(open));
+    b.firstChild.textContent=open?'Свернуть ':'Все клиенты ';
+    if(open && !reduced.matches) otherLogos.animate([{opacity:.3,transform:'translateY(-10px)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});
+  };
+}
+addClients();
+for(const link of [$('.address-link'),$('.social-vk'),$('.social-youtube'),$('.social-facebook'),$('.social-site')]){
+  const field=link.classList.contains('address-link')?'map':link.className.split('-').at(-1).replace(/^site$/,'website');
+  const target=archive.contacts[field];if(target&&/^https:\/\//.test(target))link.href=target;
+}
+$('.office .map-link').href=$('.address-link').href;
+const form=$('#mail-draft');
+for(const s of archive.services)form.elements.theme.add(option(s.name,s.name));
+function draftText(){
+  const data = Object.fromEntries(new FormData(form));
+  return {subject:'Dolphin Street: '+(data.theme||'Обсудить проект'),body:[
+    'Здравствуйте!','',data.story.trim(),'',
+    [data.first.trim(),data.last.trim()].filter(Boolean).join(' '),
+    data.email.trim(),data.phone.trim()
+  ].join('\n').trim()};
+}
+form.onsubmit=e=>{
+  e.preventDefault();
+  const {subject,body}=draftText();
+  const mailto='mailto:welcome@dolphinstreet.ru?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  $('.draft-status').textContent='Если почта не открылась, скопируйте текст и напишите на welcome@dolphinstreet.ru.';
+  location.href=mailto;
+};
+$('.copy-request').onclick=async()=>{
+  if(!form.reportValidity())return;
+  const draft=draftText(), text=draft.subject+'\n\n'+draft.body;
+  let ok=false;
+  try {await navigator.clipboard.writeText(text);ok=true;}catch{
+    const area=tag('textarea');area.value=text;area.style.position='fixed';area.style.left='-10000px';document.body.append(area);area.select();
+    try {ok=document.execCommand('copy');}catch{}
+    area.remove();
+  }
+  $('.draft-status').textContent=ok?'Текст письма скопирован.':'Не удалось скопировать. Выделите текст вручную.';
+};
+
+
+// Paper follows a mouse at most a few degrees; touch uses the carousel instead.
+const fine = matchMedia('(hover:hover) and (pointer:fine)');
+let tiltFrame=0;
+fan.addEventListener('pointermove',e=>{
+  if(!fine.matches || reduced.matches || fanMotion || e.pointerType==='touch')return;
+  const paper=prints[active]?.querySelector('.paper');
+  if(!paper)return;
+  const bounds=paper.getBoundingClientRect();
+  const x=(e.clientX-bounds.left)/bounds.width;
+  const y=(e.clientY-bounds.top)/bounds.height;
+  cancelAnimationFrame(tiltFrame);
+  tiltFrame=requestAnimationFrame(()=>{
+    if(x<0||x>1||y<0||y>1||fanMotion) {paper.style.removeProperty('--tilt');paper.style.removeProperty('--sheen');return;}
+    paper.style.setProperty('--tilt','perspective(1100px) rotateY('+((x-.5)*5).toFixed(2)+'deg) rotateX('+((.5-y)*5).toFixed(2)+'deg) translateY(-1.3%) scale(1.015)');
+    paper.style.setProperty('--sheen','radial-gradient(ellipse at '+Math.round(x*100)+'% '+Math.round(y*100)+'%, #ffffff1a, transparent 56%)');
+  });
+},{passive:true});
+function untilt(){cancelAnimationFrame(tiltFrame);for(const n of prints){const p=n.querySelector('.paper');p.style.removeProperty('--tilt');p.style.removeProperty('--sheen');}}
+fan.addEventListener('pointerleave',untilt);
+fan.addEventListener('pointerdown',untilt);
+reduced.addEventListener('change',untilt);
+const inView=!reduced.matches && 'IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+  for(const entry of entries) if(entry.isIntersecting){
+    if(!reduced.matches) entry.target.animate([{transform:'translateY(25px)',opacity:.3},{transform:'none',opacity:1}],{duration:630,easing:'cubic-bezier(.15,.83,.3,1)'});
+    inView.unobserve(entry.target);
+  }
+},{threshold:.1}):null;
+for(const el of all('.section h2,.statement,.contact-grid,.offer,.clients'))inView?.observe(el);
+
+const menu = $('nav');
+const burger = $('.burger');
+function setMenu(open) {
+  menu.classList.toggle('shown',open);
+  burger.setAttribute('aria-expanded',open);
+}
+burger.onclick = () => setMenu(!menu.classList.contains('shown'));
+document.addEventListener('click', event => {
+  if (!burger.contains(event.target)) setMenu(false);
+});
+
+const copy = $('.copy');
+let resetCopy;
+copy.onclick = async () => {
+  const email = $('.mail a');
+  const feedback = $('.feedback');
+  try {
+    await navigator.clipboard.writeText(email.textContent);
+    feedback.textContent = 'Почта скопирована';
+    copy.querySelector('use').setAttribute('href','#check');
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(email);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    feedback.textContent = document.execCommand('copy') ? 'Почта скопирована' : 'Адрес выделен для копирования';
+  }
+  clearTimeout(resetCopy);
+  resetCopy = setTimeout(() => {
+    feedback.textContent = '';
+    copy.querySelector('use').setAttribute('href','#copy');
+  },2400);
+};
+
+
+const album = $('.album');
+const stage = $('.stage');
+const spread = $('.spread');
+const viewer = $('.viewer');
+const frame = $('.photo-frame');
+const autoplay = $('.autoplay');
+const progress = $('.progress');
+const credits = $('.credits');
+const template = $('#sheet');
+const compact = matchMedia('(max-width:760px) and (orientation:portrait)');
+let reading = projects[0];
+let returnURL = '';
+let playing = false;
+let timer;
+let photoIndex = 0;
+let flipping = null;
+let fullscreenHere = false;
+
+const pdfPages={"1":17,"2":32,"3":21,"4":29,"5":38,"9":24,"10":28,"11":10,"13":20,"19":12,"20":13,"21":22,"22":25,"23":26,"24":27,"25":30,"26":33,"27":35,"28":37,"30":40,"31":46,"32":49,"33":50,"34":51,"35":52,"36":53,"37":54,"38":55,"40":57,"41":59,"42":60,"43":62,"44":63,"47":56,"49":43,"56":42,"57":11,"58":34,"59":45,"60":47,"61":48,"67":19,"68":18,"69":8,"70":9,"71":44,"72":7,"81":31,"83":15,"84":61};
+function makeSpread(item) {
+  const page=template.content.cloneNode(true);
+  const cover=page.querySelector('.cover img');setPhoto(cover,item);
+  cover.src=photos[item.images[0]];
+  if(!item.featured)cover.classList.add('archive-cover');
+  page.querySelector('.cover').onclick=()=>openPhoto(0);
+  page.querySelector('.running strong').textContent=item.client;
+  page.querySelector('.running span').textContent=item.type;
+  const title=page.querySelector('h3');
+  title.textContent=item.title;
+  if(item.title.length>35)title.classList.add('large-title');
+  page.querySelector('p').textContent=item.text;
+  const body=page.querySelector('.case-body');
+  body.addEventListener('scroll',()=>body.classList.toggle('has-scroll',body.scrollTop>0),{passive:true});
+  const printed = pdfPages[item.workId];
+  if(printed){
+    const link=tag('a','printed','В портфолио · стр. '+printed+' ');
+    link.href='assets/portfolio.pdf#page='+printed;
+    link.target='_blank';link.rel='noopener';link.onclick=()=>setPlaying(false);
+    link.title='Открыть страницу '+printed+' в печатном портфолио 2021 года (PDF)';
+    link.insertAdjacentHTML('beforeend',icon('out'));
+    body.append(link);
+  }
+  const link=page.querySelector('.film');
+  const tags=page.querySelector('.case-tags');
+  item.categories.forEach((text,i)=>{
+    const button=tag('button','',text);
+    button.onclick=()=>browseBy({category:item.categoryIds[i]});
+    tags.append(button);
+  });
+  const details=page.querySelector('.details');
+  if(item.video) {
+    link.hidden=false;link.href=item.video;link.onclick=()=>setPlaying(false);
+    details.hidden=true;
+  } else {
+    const images=item.images.slice(1);
+    if(!images.length)details.hidden=true;
+    images.slice(0,3).forEach((name,index)=>{
+      const thumb=tag('button');
+      thumb.setAttribute('aria-label','Рассмотреть фото '+(index+2));
+      const image=new Image();image.src=photos[name];image.alt='';image.draggable=false;
+      thumb.append(image);thumb.onclick=()=>openPhoto(index+1);
+      if(index===2&&images.length>3)thumb.append(tag('span','extra-count','+'+(images.length-3)));
+      details.append(thumb);
+    });
+  }
+  return page;
+}
+
+function stopFlip() {
+  if (flipping) {
+    flipping.remove();
+    flipping = null;
+  }
+}
+
+// A fixed half of the previous spread stays under a double-sided leaf until it lands.
+function flip(oldPages,direction) {
+  const forward = direction > 0;
+  const front = forward ? 'right' : 'left';
+  const back = forward ? 'left' : 'right';
+  const layer = document.createElement('div');
+  layer.className = 'turn ' + (forward ? 'next' : 'prev');
+  layer.inert = true;
+  layer.setAttribute('aria-hidden','true');
+  const leaf = document.createElement('div');
+  leaf.className = 'leaf';
+  const fixed = oldPages.querySelector('.'+back);
+  const oldFace = oldPages.querySelector('.'+front);
+  const newFace = spread.querySelector('.'+back).cloneNode(true);
+  leaf.append(oldFace,newFace);
+  layer.append(fixed,leaf);
+  spread.append(layer);
+  flipping = layer;
+  const sign = forward ? -1 : 1;
+  const turn = leaf.animate([
+    {transform:'rotateY(0deg)'},
+    {transform:'rotateY(' + 88*sign + 'deg)',offset:.49},
+    {transform:'rotateY(' + 180*sign + 'deg)'}
+  ],{duration:860,easing:'cubic-bezier(.42,.05,.18,1)',fill:'forwards'});
+  turn.onfinish = () => {
+    if (flipping === layer) stopFlip();
+  };
+}
+
+function showProject(item,direction=0) {
+  stopFlip();
+  const old = document.createDocumentFragment();
+  old.append(...spread.children);
+  reading = item;
+  spread.append(makeSpread(item));
+  if (!collection.includes(item)) collection=projects;
+  const index = collection.indexOf(item);
+  $('.folio').textContent = number(index+1) + ' / ' + number(collection.length);
+  for(const b of all('[data-turn]')) b.disabled=collection.length<2;
+  autoplay.hidden=collection.length<2;
+  album.setAttribute('aria-label',item.client+' — '+item.title);
+  const body=spread.querySelector('.case-body');
+  body.scrollTop=0;
+  let moreText=tag('button','keep-reading');
+  moreText.hidden=true;
+  body.after(moreText);
+  let pageUp=false;
+  const sync=()=>{
+    if(!body.isConnected)return;
+    const over=body.scrollHeight-body.clientHeight;
+    pageUp=over-body.scrollTop<3;
+    moreText.hidden=compact.matches||over<3;
+    moreText.textContent=pageUp?'К началу ↑':'Читать дальше ↓';
+    body.classList.toggle('more-below',!moreText.hidden&&!pageUp);
+  };
+  moreText.onclick=()=>{
+    setPlaying(false);body.scrollTo({top:pageUp?0:body.scrollTop+Math.max(body.clientHeight*.8,40),behavior:reduced.matches?'auto':'smooth'});
+  };
+  body.addEventListener('scroll',sync,{passive:true});
+  if('ResizeObserver' in window){
+    if(showProject.observer)showProject.observer.disconnect();
+    showProject.observer=new ResizeObserver(sync);
+    showProject.observer.observe(body);
+  }
+  requestAnimationFrame(sync);
+  $('.spread').querySelector('.case-body').onwheel=e=>{if(playing)setPlaying(false)};
+  stage.scrollTop = 0;
+  if (reduced.matches || !direction) return;
+  if (compact.matches) {
+    spread.animate([{transform:'translateX('+(direction*28)+'px)',opacity:.15},{transform:'none',opacity:1}],{duration:340,easing:'ease-out'});
+  } else {
+    flip(old,direction);
+  }
+}
+
+function scheduleTurn() {
+  clearTimeout(timer);
+  for(const animation of progress.getAnimations()) animation.cancel();
+  if (!playing) return;
+  const delay = Math.min(19500,Math.max(8500,reading.text.length*28));
+  if (!reduced.matches) progress.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:delay,fill:'forwards'});
+  timer = setTimeout(() => {
+    if (reading === collection.at(-1)) finishShow();
+    else turn(1);
+  },delay);
+}
+
+function showCredits(visible) {
+  credits.hidden = !visible;
+  for (const section of all('.reader > :not(.credits)')) section.inert = visible;
+}
+function finishShow() {
+  setPlaying(false);
+  showCredits(true);
+  if (!reduced.matches) credits.animate([{opacity:0},{opacity:1}],{duration:680});
+  $('.replay').focus({preventScroll:true});
+}
+$('.end-show').onclick = closeBook;
+$('.replay').onclick = () => {
+  showCredits(false);
+  history.replaceState(null,'',projectLink(collection[0]));
+  openBook(collection[0],true);
+  autoplay.focus({preventScroll:true});
+};
+
+function setPlaying(play) {
+  playing = play;
+  autoplay.querySelector('span').textContent = play ? 'Пауза' : 'Автопоказ';
+  autoplay.querySelector('use').setAttribute('href',play ? '#pause' : '#play');
+  autoplay.setAttribute('aria-pressed',String(play));
+  scheduleTurn();
+}
+
+function turn(direction) {
+  if(collection.length<2)return;
+  const index=(collection.indexOf(reading)+direction+collection.length)%collection.length;
+  const item=collection[index];
+  history.replaceState(history.state,'',projectLink(item));
+  showProject(item,direction);
+  scheduleTurn();
+}
+
+function openBook(item,play) {
+  if (!album.open) {
+    album.showModal();
+    $('.close').focus({preventScroll:true});
+  }
+  showProject(item);
+  setPlaying(play);
+}
+function exitBook() {
+  setPlaying(false);
+  showCredits(false);
+  stopFlip();
+  if (viewer.open) viewer.close();
+  if (showProject.observer)showProject.observer.disconnect();
+  if (album.open) album.close();
+  if (fullscreenHere && document.fullscreenElement) document.exitFullscreen().catch(()=>{});
+  fullscreenHere = false;
+}
+function closeBook() {
+  if (returnURL) { const hash = new URL(returnURL).hash; history.replaceState(null,'',hash||'#top'); returnURL=''; exitBook(); }
+  else {
+    history.replaceState(null,'','#projects');
+    exitBook();focusProjects();
+  }
+}
+function route(event) {
+  const item = byId(location.hash.replace(/^#project\//,''));
+  if (!item) {
+    if (album.open) exitBook();
+    returnURL = '';
+    if(location.hash==='#work' || location.hash==='#archive'||(!event&&location.hash==='#projects')) {
+      requestAnimationFrame(()=>editionRoot.scrollIntoView({block:'start',behavior:'instant'}));
+    }
+    return;
+  }
+  if (!album.open) {
+    returnURL=event?.oldURL||'';
+    collection = chosenCollection?.includes(item) ? chosenCollection : projects;
+  }
+  chosenCollection=null;
+  openBook(item,false);
+}
+function startAlbum(play) {
+  collection=play?[...deck.slice(active),...deck.slice(0,active)]:projects;
+  const first=collection[0];
+  returnURL = location.href;
+  history.pushState(null,'',projectLink(first));
+  openBook(first,play);
+}
+window.addEventListener('hashchange',route);
+
+$('.read-book').onclick = () => startAlbum(false);
+$('.close').onclick = closeBook;
+album.oncancel = event => {
+  event.preventDefault();
+  closeBook();
+};
+for (const el of all('[data-turn]')) el.onclick = () => turn(Number(el.dataset.turn));
+bindSwipe(stage,turn);
+autoplay.onclick = () => {
+  if (!playing && reading === collection.at(-1)) turn(1);
+  setPlaying(!playing);
+};
+document.addEventListener('visibilitychange',() => {
+  if(document.hidden && playing) setPlaying(false);
+});
+function jumpFromBook(anchor) {
+  exitBook();
+  history.replaceState(null,'',anchor);
+  returnURL = '';
+  $(anchor).scrollIntoView();
+}
+$('.back-all').onclick=()=>{
+  resetCatalog();
+  exitBook();returnURL='';
+  history.replaceState(null,'','#projects');
+  focusProjects();
+};
+$('.contact-link').onclick = event => {
+  event.preventDefault();
+  jumpFromBook('#contacts');
+};
+const expand = $('.expand');
+expand.hidden = !document.fullscreenEnabled;
+expand.onclick = async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else {
+      await document.documentElement.requestFullscreen();
+      fullscreenHere = true;
+    }
+  } catch { expand.hidden = true }
+};
+document.addEventListener('fullscreenchange', () => {
+  expand.title = document.fullscreenElement ? 'Выйти из полноэкранного режима' : 'На весь экран';
+  expand.setAttribute('aria-label',expand.title);
+  if (!document.fullscreenElement) fullscreenHere = false;
+});
+
+function openPhoto(index) {
+  setPlaying(false);
+  stopFlip();
+  const images = photoNames(reading);
+  photoIndex = (index + images.length) % images.length;
+  const img = frame.querySelector('img');
+  frame.classList.remove('enlarged');
+  img.src = photos[images[photoIndex]];
+  img.alt = photoIndex === 0 ? reading.alt : reading.client + ' — ' + reading.title + ', фото ' + (photoIndex+1);
+  const info = images.length === 1 ? reading.client : number(photoIndex+1)+' / '+number(images.length);
+  $('.photo-index').textContent = info;
+  all('[data-photo]').forEach(button => button.hidden = images.length < 2);
+  if(!viewer.open) viewer.showModal();
+  if(!reduced.matches) img.animate([{opacity:.3},{opacity:1}],{duration:250});
+}
+$('.close-photo').onclick = () => viewer.close();
+for (const el of all('[data-photo]')) el.onclick = () => openPhoto(photoIndex + Number(el.dataset.photo));
+bindSwipe(frame,direction => openPhoto(photoIndex+direction));
+function focusPhoto(event) {
+  const bounds = frame.getBoundingClientRect();
+  const x = Math.max(0,Math.min(1,(event.clientX - bounds.left)/bounds.width));
+  const y = Math.max(0,Math.min(1,(event.clientY - bounds.top)/bounds.height));
+  frame.style.setProperty('--x', x*100+'%');
+  frame.style.setProperty('--y', y*100+'%');
+}
+frame.onclick = event => {
+  focusPhoto(event);
+  frame.classList.toggle('enlarged');
+};
+frame.onkeydown = event => {
+  if(event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    frame.style.removeProperty('--x');
+    frame.style.removeProperty('--y');
+    frame.classList.toggle('enlarged');
+  }
+};
+frame.onpointermove = event => {
+  if (frame.classList.contains('enlarged')) focusPhoto(event);
+};
+window.addEventListener('keydown',event => {
+  if ($('#object-view').open && !viewer.open) return;
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(event.target.tagName) || event.target.isContentEditable)return;
+  if(event.key === 'Escape' && menu.classList.contains('shown')) {
+    setMenu(false);
+    burger.focus();
+  }
+  if (event.altKey || event.metaKey || event.ctrlKey) return;
+  if (!credits.hidden) return;
+  if (!['ArrowLeft','ArrowRight'].includes(event.key)) return;
+  const direction = event.key === 'ArrowRight' ? 1 : -1;
+  if (viewer.open) openPhoto(photoIndex+direction);
+  else if (album.open) turn(direction);
+  else if (fan.getBoundingClientRect().bottom > 0 && fan.getBoundingClientRect().top < innerHeight && !menu.classList.contains('shown')) {
+    if (event.repeat && (fanTarget - currentFan().position) * direction > 1.4) return;
+    const focused = fan.contains(document.activeElement);
+    arrange(active+direction);
+    if(focused) prints[active].focus({preventScroll:true});
+  }
+});
+route();
+
+// A glass over the original engraving, not another carousel.
+// Native range keyboard support also makes the six fragments reachable without a mouse.
+(() => {
+  const panel=$('.engraving'), glass=$('.glass'), lens=$('.glass-optic'), enlargement=$('.glass-optic img');
+  const control=$('.glass-control');
+  if (!panel || !('ResizeObserver' in window)) return;
+  control.hidden = false;
+  glass.hidden = false;
+  $('.glass-caption').hidden = false;
+  let x=.58, y=.30, drag=false, raf=0, width=0, height=0, radius=0;
+  const power=1.84;
+  function show() {
+    raf=0;
+    const inset=Math.max(radius / power, 0);
+    const centerX=Math.max(inset,Math.min(width-inset,width*x));
+    const centerY=Math.max(inset,Math.min(height-inset,height*y));
+    const offsetX=radius-centerX*power,offsetY=radius-centerY*power;
+    glass.style.transform='translate3d('+centerX.toFixed(1)+'px,'+centerY.toFixed(1)+'px,0) translate(-50%,-50%)';
+    enlargement.style.transform='translate3d('+offsetX.toFixed(2)+'px,'+offsetY.toFixed(2)+'px,0)';
+    lens.style.setProperty('--beam',Math.round(20+x*27)+'%');
+  }
+  function queue() { if (!raf) raf=requestAnimationFrame(show); }
+  new ResizeObserver(()=>{
+    width=panel.clientWidth; height=panel.clientHeight;
+    radius=lens.clientWidth*.5;
+    enlargement.style.width=(width*power)+'px';
+    enlargement.style.height=(height*power)+'px';
+    queue();
+  }).observe(panel);
+  function point(e) {
+    if (!e.isPrimary || (!drag && e.pointerType!=='mouse')) return;
+    const bounds=control.getBoundingClientRect();
+    const pad=radius/power;
+    x=Math.min(1,Math.max(0,(e.clientX-bounds.left)/bounds.width));
+    y=Math.min(1,Math.max(0,(e.clientY-bounds.top)/bounds.height));
+    control.value=Math.max(0,Math.min(100,Math.round((x*width-pad)*100/(width-2*pad))));
+    queue();
+  }
+  control.addEventListener('pointerdown', e=>{
+    if (e.button!==0 || !e.isPrimary)return;
+    e.preventDefault(); drag=true;
+    control.setPointerCapture(e.pointerId); control.focus({preventScroll:true});
+    point(e);
+  });
+  control.addEventListener('pointermove',point,{passive:true});
+  for (const event of ['pointerup','pointercancel','lostpointercapture']) control.addEventListener(event,()=>{drag=false});
+  control.addEventListener('input',()=>{
+    if(drag)return;
+    const pad=radius/power;
+    x=(pad+Number(control.value)*.01*(width-2*pad))/width;
+    y=.28; queue();
+  });
+})();
+  </script>
+  <script src="assets/experiment-3d/viewer.js"></script>
+</body>
+</html>
